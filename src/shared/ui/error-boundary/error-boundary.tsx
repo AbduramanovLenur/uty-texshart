@@ -3,7 +3,7 @@ import { Button, Result } from 'antd';
 
 import { i18n } from '../../config/i18n/i18n';
 
-interface Props {
+interface IProps {
   children: ReactNode;
 }
 
@@ -11,8 +11,8 @@ interface State {
   hasError: boolean;
 }
 
-class ErrorBoundary extends Component<Props, State> {
-  constructor(props: Props) {
+class ErrorBoundary extends Component<IProps, State> {
+  constructor(props: IProps) {
     super(props);
     this.state = { hasError: false };
   }

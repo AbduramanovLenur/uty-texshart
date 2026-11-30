@@ -1,4 +1,5 @@
-import { LogStatuses, type TLogStatus } from '../constants/log-statuses';
+import { LogStatuses } from '../constants/log-statuses';
+import type { TLogStatus } from '../types/log-status';
 
 import type { IStatusTagConfig } from '@shared/types';
 

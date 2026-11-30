@@ -5,7 +5,8 @@ import cn from 'classnames';
 
 import ProfileInformation from './profile-information';
 import ProfileSessionsTable from './profile-sessions-table';
-import { TabKeys, type TTabKey } from '../model/constants/tab-keys';
+import { TabKeys } from '../model/constants/tab-keys';
+import type { TTabKey } from '../model/types/tab-key';
 
 import styles from './profile.module.scss';
 

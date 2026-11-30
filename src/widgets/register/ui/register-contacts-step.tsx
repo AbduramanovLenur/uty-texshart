@@ -15,12 +15,12 @@ import { open as openRegisterTermsModal } from '@features/register-terms-modal';
 
 const { Item } = Form;
 
-interface IRegisterContactsStepProps {
+interface IProps {
   isActive: boolean;
   onBack: () => void;
 }
 
-const RegisterContactsStep: FC<IRegisterContactsStepProps> = ({
+const RegisterContactsStep: FC<IProps> = ({
   isActive,
   onBack,
 }) => {
