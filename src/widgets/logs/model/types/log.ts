@@ -1,4 +1,4 @@
-import type { TLogStatus } from '../constants/log-statuses';
+import type { TLogStatus } from './log-status';
 
 export interface ILogItem {
   key: string;

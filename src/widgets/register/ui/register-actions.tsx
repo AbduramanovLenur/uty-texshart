@@ -5,11 +5,11 @@ import cn from 'classnames';
 
 import styles from './register-actions.module.scss';
 
-interface IRegisterActionsProps {
+interface IProps {
   onBack: () => void;
 }
 
-const RegisterActions: FC<IRegisterActionsProps> = ({ onBack }) => {
+const RegisterActions: FC<IProps> = ({ onBack }) => {
   const { t } = useTranslation();
 
   return (

@@ -10,13 +10,13 @@ import { certificateOptions } from '../model/config/certificate-options';
 import CertificateCard from './certificate-card';
 import styles from './e-imzo.module.scss';
 
-interface IEImzoProps {
+interface IProps {
   className?: string;
   value?: string;
   onChange?: (value: string | undefined) => void;
 }
 
-const EImzo: FC<IEImzoProps> = ({ className, value, onChange }) => {
+const EImzo: FC<IProps> = ({ className, value, onChange }) => {
   const { t } = useTranslation();
 
   return (

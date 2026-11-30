@@ -7,12 +7,12 @@ import { getSteps } from '../model/lib/utils/get-steps';
 
 import styles from './create-application-steps.module.scss';
 
-interface ICreateApplicationStepsProps {
+interface IProps {
   current: number;
   onChange: (value: number) => void;
 }
 
-const CreateApplicationSteps: FC<ICreateApplicationStepsProps> = ({
+const CreateApplicationSteps: FC<IProps> = ({
   current,
   onChange,
 }) => {

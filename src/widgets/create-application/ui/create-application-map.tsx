@@ -11,11 +11,11 @@ import styles from './create-application-map.module.scss';
 
 const { Item } = Form;
 
-interface ICreateApplicationMapProps {
+interface IProps {
   isActive?: boolean;
 }
 
-const CreateApplicationMap: FC<ICreateApplicationMapProps> = ({
+const CreateApplicationMap: FC<IProps> = ({
   isActive = true,
 }) => {
   const { t } = useTranslation();

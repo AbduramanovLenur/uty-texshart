@@ -9,11 +9,11 @@ import styles from './certificate-card.module.scss';
 
 const { Title } = Typography;
 
-type Props = {
+interface IProps {
   option: CertificateOption;
 };
 
-const CertificateCard: FC<Props> = ({ option }) => {
+const CertificateCard: FC<IProps> = ({ option }) => {
   const { t } = useTranslation();
 
   return (

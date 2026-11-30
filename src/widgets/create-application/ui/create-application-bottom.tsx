@@ -5,7 +5,7 @@ import cn from 'classnames';
 
 import styles from './create-application-bottom.module.scss';
 
-interface ICreateApplicationBottomProps {
+interface IProps {
   onReset?: () => void;
   onNext?: () => void;
   onBack?: () => void;
@@ -18,7 +18,7 @@ interface ICreateApplicationBottomProps {
   isLoading?: boolean;
 }
 
-const CreateApplicationBottom: FC<ICreateApplicationBottomProps> = ({
+const CreateApplicationBottom: FC<IProps> = ({
   onReset,
   onNext,
   onBack,
