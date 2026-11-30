@@ -7,17 +7,17 @@ interface IProps {
   children: ReactNode;
 }
 
-interface State {
+interface IState {
   hasError: boolean;
 }
 
-class ErrorBoundary extends Component<IProps, State> {
+class ErrorBoundary extends Component<IProps, IState> {
   constructor(props: IProps) {
     super(props);
     this.state = { hasError: false };
   }
 
-  static getDerivedStateFromError(): State {
+  static getDerivedStateFromError(): IState {
     return { hasError: true };
   }
 

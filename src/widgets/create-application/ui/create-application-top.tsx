@@ -9,12 +9,12 @@ import styles from './create-application-top.module.scss';
 
 const { Title } = Typography;
 
-interface ICreateApplicationTopProps {
+interface IProps {
   title?: string;
   onSaveDraft?: () => void;
 }
 
-const CreateApplicationTop: FC<ICreateApplicationTopProps> = ({
+const CreateApplicationTop: FC<IProps> = ({
   title,
   onSaveDraft,
 }) => {

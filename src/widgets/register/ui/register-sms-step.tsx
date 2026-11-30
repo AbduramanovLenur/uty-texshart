@@ -8,12 +8,12 @@ import RegisterActions from './register-actions';
 
 const { Item } = Form;
 
-interface IRegisterSmsStepProps {
+interface IProps {
   isActive: boolean;
   onBack: () => void;
 }
 
-const RegisterSmsStep: FC<IRegisterSmsStepProps> = ({
+const RegisterSmsStep: FC<IProps> = ({
   isActive,
   onBack,
 }) => {
