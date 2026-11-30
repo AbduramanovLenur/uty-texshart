@@ -3,14 +3,14 @@ import type { FC } from 'react';
 import cn from 'classnames';
 import { useTranslation } from 'react-i18next';
 
-import type { CertificateOption } from '../model/types/certificate-option';
+import type { ICertificateOption } from '../model/types/certificate-option';
 
 import styles from './certificate-card.module.scss';
 
 const { Title } = Typography;
 
 interface IProps {
-  option: CertificateOption;
+  option: ICertificateOption;
 };
 
 const CertificateCard: FC<IProps> = ({ option }) => {

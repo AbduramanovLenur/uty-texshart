@@ -1,5 +1,5 @@
-import type { Language } from '@/shared/types';
+import type { TLanguage } from '@/shared/types';
 
-export const defaultLanguage: Language = 'uz';
+export const defaultLanguage: TLanguage = 'uz';
 
 export const languages = ['uz', 'ru'] as const;

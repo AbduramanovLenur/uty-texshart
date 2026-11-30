@@ -4,15 +4,15 @@ import type { CheckboxChangeEvent } from 'antd/es/checkbox';
 import { useTranslation } from 'react-i18next';
 import cn from 'classnames';
 
-import type { IMapLayerFilters, TMapLayerFilterKey } from '../model/types/layer-filters';
+import type { TMapLayerFilters, TMapLayerFilterKey } from '../model/types/layer-filters';
 import { defaultMapLayerFilters } from '../model/config/layer-filters';
 import { getMapLayerFilterOptions } from '../model/lib/utils/get-map-layer-filter-options';
 
 import styles from './map-layer-filters.module.scss';
 
 interface IProps {
-  value?: IMapLayerFilters;
-  onChange?: (filters: IMapLayerFilters) => void;
+  value?: TMapLayerFilters;
+  onChange?: (filters: TMapLayerFilters) => void;
   className?: string;
   disabled?: boolean;
 }

@@ -5,7 +5,7 @@ import cn from 'classnames';
 
 import { useLanguageOptions } from '../model/config/language-options';
 import { defaultLanguage } from '@shared/config';
-import type { Language } from '@shared/types';
+import type { TLanguage } from '@shared/types';
 import { IconDownArrow } from '@shared/assets';
 
 import styles from './language-switcher.module.scss';
@@ -18,7 +18,7 @@ const LanguageSwitcher: FC<IProps> = ({ className }) => {
   const { i18n } = useTranslation();
   const options = useLanguageOptions();
 
-  const handleChange = (value: Language) => {
+  const handleChange = (value: TLanguage) => {
     if (value === i18n.language) {
       return;
     }
@@ -27,12 +27,12 @@ const LanguageSwitcher: FC<IProps> = ({ className }) => {
   };
 
   return (
-    <Select<Language>
+    <Select<TLanguage>
       className={cn(styles['language-switcher'], className)}
       variant='borderless'
       suffixIcon={<IconDownArrow />}
       options={options}
-      value={(i18n.language as Language) || defaultLanguage}
+      value={(i18n.language as TLanguage) || defaultLanguage}
       onChange={handleChange}
     />
   );

@@ -1,4 +1,4 @@
-import { type AuthTokens } from '../types/auth';
+import type { IAuthTokens } from '../types/auth';
 
 let accessToken: string | null = null;
 let refreshToken: string | null = null;
@@ -11,7 +11,7 @@ export function getRefreshToken(): string | null {
   return refreshToken;
 }
 
-export function setTokens(tokens: AuthTokens): void {
+export function setTokens(tokens: IAuthTokens): void {
   accessToken = tokens.accessToken;
 
   if (tokens.refreshToken) {

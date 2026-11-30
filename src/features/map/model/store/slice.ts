@@ -4,7 +4,7 @@ import { MapTileType } from '../constants/map-tile-type';
 import { defaultMapLayerFilters } from '../config/layer-filters';
 import type { IState } from '../types/state';
 import type { TMapTileType } from '../types/map-type';
-import type { IMapLayerFilters } from '../types/layer-filters';
+import type { TMapLayerFilters } from '../types/layer-filters';
 
 const initialState: IState = {
   tileType: MapTileType.STREET,
@@ -22,7 +22,7 @@ const slice = createSlice({
     setSelectedRegion: (state, action: PayloadAction<string | undefined>) => {
       state.selectedRegion = action.payload;
     },
-    setLayerFilters: (state, action: PayloadAction<IMapLayerFilters>) => {
+    setLayerFilters: (state, action: PayloadAction<TMapLayerFilters>) => {
       state.layerFilters = action.payload;
     },
     resetMapState: () => initialState,
