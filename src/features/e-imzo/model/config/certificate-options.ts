@@ -1,6 +1,6 @@
-import type { CertificateOption } from '../types/certificate-option';
+import type { ICertificateOption } from '../types/certificate-option';
 
-export const certificateOptions: CertificateOption[] = [
+export const certificateOptions: ICertificateOption[] = [
   {
     value: '0',
     label: 'Tech Innovations LLC',

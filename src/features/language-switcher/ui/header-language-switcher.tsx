@@ -5,7 +5,7 @@ import cn from 'classnames';
 
 import { useHeaderLanguageOptions } from '../model/config/header-language-options';
 import { defaultLanguage } from '@shared/config';
-import type { Language } from '@shared/types';
+import type { TLanguage } from '@shared/types';
 import { IconDownArrow } from '@shared/assets';
 
 import styles from './header-language-switcher.module.scss';
@@ -18,7 +18,7 @@ const HeaderLanguageSwitcher: FC<IProps> = ({ className }) => {
   const { i18n } = useTranslation();
   const options = useHeaderLanguageOptions();
 
-  const handleChange = (value: Language) => {
+  const handleChange = (value: TLanguage) => {
     if (value === i18n.language) {
       return;
     }
@@ -27,12 +27,12 @@ const HeaderLanguageSwitcher: FC<IProps> = ({ className }) => {
   };
 
   return (
-    <Select<Language>
+    <Select<TLanguage>
       className={cn(styles['header-language-switcher'], className)}
       size='large'
       suffixIcon={<IconDownArrow />}
       options={options}
-      value={(i18n.language as Language) || defaultLanguage}
+      value={(i18n.language as TLanguage) || defaultLanguage}
       onChange={handleChange}
     />
   );

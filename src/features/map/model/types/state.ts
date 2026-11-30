@@ -1,8 +1,8 @@
 import type { TMapTileType } from './map-type';
-import type { IMapLayerFilters } from './layer-filters';
+import type { TMapLayerFilters } from './layer-filters';
 
 export interface IState {
   tileType: TMapTileType;
   selectedRegion?: string;
-  layerFilters: IMapLayerFilters;
+  layerFilters: TMapLayerFilters;
 }

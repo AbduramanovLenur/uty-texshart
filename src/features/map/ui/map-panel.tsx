@@ -12,7 +12,7 @@ import type { IRailwayPointInfo } from '../model/types/point-info';
 import type { TMapTileType } from '../model/types/map-type';
 import type { IRegionOption } from '../model/types/region-option';
 import type { TCoordinates } from '../model/types/coordinates';
-import type { IMapLayerFilters } from '../model/types/layer-filters';
+import type { TMapLayerFilters } from '../model/types/layer-filters';
 import type { IState } from '../model/types/state';
 import { formatCoords } from '../model/lib/utils/format-coords';
 import { getCoordsKey } from '../model/lib/utils/get-coords-key';
@@ -62,7 +62,7 @@ const MapPanel: FC<IProps> = ({
     dispatch(setSelectedRegion(regionId));
   };
 
-  const handleLayerFiltersChange = (filters: IMapLayerFilters) => {
+  const handleLayerFiltersChange = (filters: TMapLayerFilters) => {
     dispatch(setLayerFilters(filters));
   };
 
