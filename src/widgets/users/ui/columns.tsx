@@ -8,10 +8,10 @@ import { FilterKeys } from '../model/constants/filter-keys';
 import type { TFilterKey } from '../model/types/filter';
 
 import { TableSearchFilter } from '@features/table-search-filter';
-import { type IUserInfo } from '@entities/user';
+import { maskPinfl, type IUserInfo } from '@entities/user';
 import { routes } from '@shared/config';
 import type { TTableFilterState } from '@shared/types';
-import { getSortOrder, maskPinfl } from '@shared/utils';
+import { getSortOrder } from '@shared/utils';
 
 export const useGetColumns = (filters: TTableFilterState<TFilterKey>): TableProps<IUserInfo>['columns'] => {
   const { t } = useTranslation();

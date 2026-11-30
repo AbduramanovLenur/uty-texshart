@@ -5,6 +5,5 @@ export { getSortOrder } from './get-sort-order';
 export { hasRoleAccess } from './has-role-access';
 export { downloadFile } from './download-file';
 export { printFile } from './print-file';
-export { maskPinfl } from './mask-pinfl';
 export { formatFileSize } from './format-file-size';
 export { copyToClipboard } from './copy-to-clipboard';
