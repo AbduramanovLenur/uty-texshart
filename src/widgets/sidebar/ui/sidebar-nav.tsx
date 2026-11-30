@@ -4,8 +4,8 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import cn from 'classnames';
 
-import type { Role, TMenuGroup } from '@shared/types';
-import { roles } from '@shared/config';
+import type { TMenuGroup } from '@shared/types';
+import { roles, type TRole } from '@entities/user';
 import { hasRoleAccess } from '@shared/utils';
 
 import { items as defaultItems } from '../model/config/menu-items';
@@ -14,7 +14,7 @@ import styles from './sidebar-nav.module.scss';
 
 interface IProps {
   items?: TMenuGroup[];
-  userRoles?: Role | Role[];
+  userRoles?: TRole | TRole[];
 }
 
 const SidebarNav: FC<IProps> = ({

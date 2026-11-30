@@ -6,9 +6,7 @@ import { FilterKeys } from '../model/constants/filter-keys';
 import type { TFilterKey } from '../model/types/filter';
 import type { IProfileSession } from '../model/types/session';
 
-import { TableDateRangeFilter } from '@features/table-date-range-filter';
-import { TableSearchFilter } from '@features/table-search-filter';
-import { TableTimeFilter } from '@features/table-time-filter';
+import { TableDateRangeFilter, TableSearchFilter, TableTimeFilter } from '@shared/ui';
 import type { TTableFilterState } from '@shared/types';
 
 export const useGetColumns = (filters: TTableFilterState<TFilterKey>): TableProps<IProfileSession>['columns'] => {

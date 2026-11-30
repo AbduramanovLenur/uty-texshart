@@ -1,8 +1,6 @@
-import type { Role } from '../types';
-
-export const hasRoleAccess = (
-  targetRoles?: Role[],
-  currentRoles?: Role | Role[],
+export const hasRoleAccess = <TRole extends string = string>(
+  targetRoles?: TRole[],
+  currentRoles?: TRole | TRole[],
 ): boolean => {
   if (!targetRoles || targetRoles.length === 0) return true;
   if (!currentRoles) return false;

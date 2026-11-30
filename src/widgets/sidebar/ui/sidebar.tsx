@@ -4,7 +4,7 @@ import cn from 'classnames';
 import SidebarNav from './sidebar-nav';
 import ProfileInfoPopover from './profile-info-popover';
 
-import { ProfileInfo } from '@entities/profile';
+import { ProfileInfo } from '@entities/user';
 
 import styles from './sidebar.module.scss';
 

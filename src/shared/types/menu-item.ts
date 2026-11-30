@@ -1,14 +1,12 @@
 import type { MenuItemType } from 'antd/es/menu/interface';
 
-import type { Role } from './role';
-
-export type TMenuItem = MenuItemType & {
-  roles?: Role[];
+export type TMenuItem<TRole extends string = string> = MenuItemType & {
+  roles?: TRole[];
 };
 
-export type TMenuGroup = {
+export type TMenuGroup<TRole extends string = string> = {
   key?: string;
   label?: React.ReactNode;
-  items: TMenuItem[];
-  roles?: Role[];
+  items: TMenuItem<TRole>[];
+  roles?: TRole[];
 };

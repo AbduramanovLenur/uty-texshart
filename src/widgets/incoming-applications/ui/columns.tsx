@@ -10,10 +10,8 @@ import type { TFilterKey } from '../model/types/filter';
 
 import { open as openViewApplicantModal } from '@features/view-applicant-modal';
 import { open as openViewProcessModal } from '@features/view-process-modal';
-import { TableDateRangeFilter } from '@features/table-date-range-filter';
-import { TableSearchFilter } from '@features/table-search-filter';
 import { type IIncomingApplication } from '@entities/application';
-import { StatusTag } from '@shared/ui';
+import { StatusTag, TableDateRangeFilter, TableSearchFilter } from '@shared/ui';
 import { routes, Statuses } from '@shared/config';
 import type { TTableFilterState } from '@shared/types';
 import { getSortOrder } from '@shared/utils';

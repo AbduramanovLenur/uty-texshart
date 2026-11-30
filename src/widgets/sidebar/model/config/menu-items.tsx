@@ -1,5 +1,6 @@
 import type { TMenuGroup } from '@shared/types';
-import { roles, routes } from '@shared/config';
+import { routes } from '@shared/config';
+import { roles } from '@entities/user';
 import {
     IconCircleInformation,
     IconDiagramNested,

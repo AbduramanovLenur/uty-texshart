@@ -7,5 +7,3 @@ import type { IStationProperties, IStationWithKm } from '../types/station';
 export const defaultStationsWithKm: IStationWithKm[] = parseStationsGeoJson(
   stationsData as unknown as FeatureCollection<Geometry, IStationProperties>,
 );
-
-export const stationsWithKm = defaultStationsWithKm;
