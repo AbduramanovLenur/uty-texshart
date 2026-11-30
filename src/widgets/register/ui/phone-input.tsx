@@ -5,7 +5,7 @@ import cn from 'classnames';
 import { PHONE_COUNTRY_CODE } from '../model/constants/register';
 import { formatUzPhone } from '../model/lib/utils/phone';
 
-interface IPhoneInputProps {
+interface IProps {
   id?: string;
   value?: string;
   onChange?: (value: string) => void;
@@ -13,7 +13,7 @@ interface IPhoneInputProps {
   className?: string;
 }
 
-const PhoneInput: FC<IPhoneInputProps> = ({
+const PhoneInput: FC<IProps> = ({
   id,
   value,
   onChange,

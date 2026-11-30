@@ -1,9 +1,6 @@
-export interface IRegionalDepartmentOption {
-  value: string;
-  label: string;
-}
+import type { IOption } from '@shared/types';
 
-export const regionalDepartmentOptionsMock: IRegionalDepartmentOption[] = [
+export const regionalDepartmentOptionsMock: IOption[] = [
   { value: 'tashkent', label: 'Toshkent hududiy bo‘limi' },
   { value: 'samarkand', label: 'Samarqand hududiy bo‘limi' },
   { value: 'bukhara', label: 'Buxoro hududiy bo‘limi' },

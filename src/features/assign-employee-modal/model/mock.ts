@@ -1,9 +1,6 @@
-export interface IEmployeeOption {
-  value: string;
-  label: string;
-}
+import type { IOption } from '@shared/types';
 
-export const employeeOptionsMock: IEmployeeOption[] = [
+export const employeeOptionsMock: IOption[] = [
   { value: '1', label: 'Azizbek Tashkentov' },
   { value: '2', label: 'Dilshodbek Rahmonov' },
   { value: '3', label: 'Gulnora Murodova' },

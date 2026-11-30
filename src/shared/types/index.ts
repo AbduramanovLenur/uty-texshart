@@ -15,3 +15,4 @@ export type {
 export type { TStatus } from './status';
 export type { IStatusTagConfig } from './status-tag';
 export type { IPreviewFile } from './preview-file';
+export type { IOption } from './option';

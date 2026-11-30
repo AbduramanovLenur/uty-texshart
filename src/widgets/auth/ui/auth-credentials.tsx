@@ -4,14 +4,11 @@ import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
 import cn from 'classnames';
 
+import type { ILoginFormValues } from '../model/types';
+
 import { routes } from '@shared/config';
 
 import styles from './auth-credentials.module.scss';
-
-interface ILoginFormValues {
-  login: string;
-  password: string;
-}
 
 const AuthCredentials: FC = () => {
   const { t } = useTranslation();
