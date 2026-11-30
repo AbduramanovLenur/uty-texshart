@@ -5,7 +5,7 @@ import cn from 'classnames';
 
 import { IconDownArrow } from '@shared/assets';
 
-import { ImageUpload } from '@features/image-upload';
+import { ImageUpload } from '@shared/ui';
 
 import { validateLocationPhotos } from '../model/lib/helpers/validators';
 import { FormFields } from '../model/constants/form-fields';

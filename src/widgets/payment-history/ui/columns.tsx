@@ -9,8 +9,7 @@ import type { TFilterKey } from '../model/types/filter';
 import { FilterKeys } from '../model/constants/filter-keys';
 
 import { open as openViewInvoiceModal } from '@features/view-invoice-modal';
-import { TableDateRangeFilter } from '@features/table-date-range-filter';
-import { TableSearchFilter } from '@features/table-search-filter';
+import { TableDateRangeFilter, TableSearchFilter } from '@shared/ui';
 import type { IPayment } from '@entities/payment';
 import { routes } from '@shared/config';
 import type { TTableFilterState } from '@shared/types';

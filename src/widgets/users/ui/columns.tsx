@@ -7,7 +7,7 @@ import cn from 'classnames';
 import { FilterKeys } from '../model/constants/filter-keys';
 import type { TFilterKey } from '../model/types/filter';
 
-import { TableSearchFilter } from '@features/table-search-filter';
+import { TableSearchFilter } from '@shared/ui';
 import { maskPinfl, type IUserInfo } from '@entities/user';
 import { routes } from '@shared/config';
 import type { TTableFilterState } from '@shared/types';

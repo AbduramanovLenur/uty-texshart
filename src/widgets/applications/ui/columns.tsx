@@ -7,10 +7,8 @@ import cn from 'classnames';
 import { FilterKeys } from '../model/constants/filter-keys';
 import type { TFilterKey } from '../model/types/filter';
 
-import { TableDateRangeFilter } from '@features/table-date-range-filter';
-import { TableSearchFilter } from '@features/table-search-filter';
-import { type IApplication } from '@/entities/application';
-import { StatusTag } from '@shared/ui';
+import { type IApplication } from '@entities/application';
+import { StatusTag, TableDateRangeFilter, TableSearchFilter } from '@shared/ui';
 import { routes, Statuses } from '@shared/config';
 import type { TTableFilterState } from '@shared/types';
 import { getSortOrder } from '@shared/utils';

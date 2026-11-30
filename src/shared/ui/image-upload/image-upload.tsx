@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import cn from 'classnames';
 
 import CircleProgress from './circle-progress';
-import { UploadStatus } from '../model/constants/status';
+import { UploadStatus } from './model/constants/status';
 
 import { IconBigPlus, IconPlusImage, IconSmallClose, IconUpload } from '@shared/assets';
 

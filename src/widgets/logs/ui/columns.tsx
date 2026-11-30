@@ -9,9 +9,7 @@ import { statusTagConfig } from '../model/config/status-tag';
 import type { TFilterKey } from '../model/types/filter';
 import type { ILogItem } from '../model/types/log';
 
-import { TableDateRangeFilter } from '@features/table-date-range-filter';
-import { TableSearchFilter } from '@features/table-search-filter';
-import { StatusTag } from '@shared/ui';
+import { StatusTag, TableDateRangeFilter, TableSearchFilter } from '@shared/ui';
 import type { TTableFilterState } from '@shared/types';
 import { getSortOrder } from '@shared/utils';
 

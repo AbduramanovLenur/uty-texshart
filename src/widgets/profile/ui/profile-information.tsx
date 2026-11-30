@@ -3,7 +3,7 @@ import { Button } from 'antd';
 import { useTranslation } from 'react-i18next';
 import cn from 'classnames';
 
-import { AvatarUpload } from '@features/avatar-upload';
+import { AvatarUpload } from '@shared/ui';
 import { useLogoutConfirm } from '@features/logout';
 import { IconLogout } from '@shared/assets';
 
