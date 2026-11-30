@@ -1,4 +1,4 @@
-import type { TModule, TPermission } from '@entities/profile';
+import type { TModule, TPermission } from '@entities/user';
 
 export interface IPermissionItem {
   key: TPermission;

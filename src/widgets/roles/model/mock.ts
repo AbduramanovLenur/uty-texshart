@@ -1,4 +1,4 @@
-import { Modules, Permissions } from '@entities/profile';
+import { Modules, Permissions } from '@entities/user';
 
 import type { IModule, IRole } from './types/role';
 
