@@ -4,4 +4,5 @@ export interface IStatusCard {
   title: string,
   count: number,
   icon: ReactNode,
+  to?: string,
 }

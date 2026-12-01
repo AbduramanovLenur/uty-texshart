@@ -1,0 +1,22 @@
+.dashboard-block {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  &__header {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--ant-margin);
+  }
+  &__title {
+    &:global(.ant-typography) {
+      margin-bottom: 0;
+      color: var(--dark-88);
+    }
+  }
+  &__description {
+    font-size: var(--ant-font-size-sm);
+    line-height: 1.5;
+    color: var(--dark-65);
+    margin-top: var(--ant-margin-xs);
+  }
+}

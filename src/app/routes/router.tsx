@@ -126,10 +126,6 @@ const router = createBrowserRouter([
             element: <LogsPage />,
           },
           {
-            path: '/log',
-            element: <LogsPage />,
-          },
-          {
             path: routes.PROFILE,
             element: <ProfilePage />,
           },

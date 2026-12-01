@@ -670,5 +670,83 @@
     "osmTrack": "Путь OSM",
     "centerLine": "ось",
     "invalidCoordinates": "Неверный формат координат"
+  },
+  "adminDashboard": {
+    "title": "Главная",
+    "periods": {
+      "today": "Сегодня",
+      "currentWeek": "Текущая неделя",
+      "currentMonth": "Текущий месяц",
+      "currentYear": "Текущий год"
+    },
+    "filters": {
+      "allBranches": "Все сети",
+      "allMtu": "Все МТУ"
+    },
+    "statistics": {
+      "registeredLegalEntities": "Зарегистрированные юридические лица",
+      "totalApplications": "Всего заявок",
+      "underReview": "Заявки на рассмотрении",
+      "technicalSpecificationsIssued": "Выдано технических условий",
+      "inConstruction": "В процессе строительства",
+      "registeredCommunications": "Коммуникации в реестре",
+      "rejected": "Отклонённые заявки",
+      "deadlineIn3Days": "Заявки с истекающим сроком (3 дня)",
+      "deadlineIn10Days": "Заявки с истекающим сроком (10 дней)"
+    },
+    "regionsChart": {
+      "title": "Заявки по регионам",
+      "series": {
+        "inProgress": "В процессе",
+        "technicalSpecificationIssued": "Выданы технические условия",
+        "rejected": "Отклонено"
+      }
+    },
+    "regionsReport": {
+      "title": "Краткий отчёт в разрезе регионов",
+      "description": "Коммуникации учитываются в каждом регионе, через который проходит трасса.",
+      "open": "Подробнее",
+      "columns": {
+        "name": "Железнодорожный регион",
+        "totalApplications": "Всего заявок",
+        "underReview": "На рассмотрении",
+        "rejected": "Отклонено",
+        "technicalSpecificationsIssued": "Выданы ТУ",
+        "inConstruction": "В строительстве",
+        "communications": "Коммуникации"
+      }
+    },
+    "communicationTypes": {
+      "title": "Типы коммуникаций",
+      "description": "Количество заявок по типам",
+      "total": "Всего",
+      "totalCount": "{{count}} шт.",
+      "types": {
+        "electricCommunication": "Электросвязь",
+        "fiberOptic": "Оптоволоконная связь",
+        "powerSupply": "Электроснабжение",
+        "waterPipes": "Водопровод и другие трубопроводы",
+        "gasPipeline": "Газопровод",
+        "other": "Прочее"
+      }
+    },
+    "registryChart": {
+      "title": "Реестр коммуникаций",
+      "description": "Данные, добавленные в реестр из архива"
+    },
+    "months": {
+      "jan": "Янв",
+      "feb": "Фев",
+      "mar": "Мар",
+      "apr": "Апр",
+      "may": "Май",
+      "jun": "Июн",
+      "jul": "Июл",
+      "aug": "Авг",
+      "sep": "Сен",
+      "oct": "Окт",
+      "nov": "Ноя",
+      "dec": "Дек"
+    }
   }
 }

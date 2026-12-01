@@ -1,15 +1,27 @@
 .status-card {
+  position: relative;
   display: flex;
   align-items: center;
   gap: var(--ant-margin);
+  height: 100%;
   background-color: var(--ant-color-fill-quaternary);
-  border: 1px solid var(--border-secondary);
   border-radius: var(--ant-border-radius-lg);
   padding: var(--ant-padding-md) var(--ant-padding) var(--ant-padding);
   transition: 0.5s;
   &:hover {
     background-color: var(--ant-blue-1);
-    border: 1px solid var(--ant-blue-2);
+  }
+  &__icon {
+    display: flex;
+    flex-shrink: 0;
+  }
+  &__body {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: var(--ant-margin-xs);
+    flex: 1;
+    min-width: 0;
   }
   &__title {
     font-size: var(--ant-font-size-sm);
@@ -21,5 +33,14 @@
     line-height: 1.4;
     font-weight: 600;
     color: var(--dark-88);
+  }
+  &__link {
+    padding: var(--ant-padding-sm);
+    color: var(--ant-blue);
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+    }
   }
 }

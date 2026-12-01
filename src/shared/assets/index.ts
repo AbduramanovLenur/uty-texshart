@@ -49,3 +49,8 @@ export { default as IconUploadOutlined } from './icons/icon-upload-outlined';
 export { default as IconLog } from './icons/icon-log';
 export { default as IconFiles } from './icons/icon-files';
 export { default as IconRailwayTrack } from './icons/icon-railway-track';
+export { default as IconArrowUpRight } from './icons/icon-arrow-up-right';
+export { default as IconPassport } from './icons/icon-passport';
+export { default as IconLoading } from './icons/icon-loading';
+export { default as IconFileDocument } from './icons/icon-file-document';
+export { default as IconCalendarClock } from './icons/icon-calendar-clock';

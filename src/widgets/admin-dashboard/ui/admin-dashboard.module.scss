@@ -1,0 +1,19 @@
+.admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: var(--ant-padding-lg);
+  &__row {
+    &:not(:last-child) {
+      border-bottom: 1px solid var(--border-secondary);
+      margin-bottom: var(--ant-margin-xl);
+      padding-bottom: var(--ant-padding-xl);
+    }
+    &--columns {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--ant-margin-lg);
+    }
+  }
+}
