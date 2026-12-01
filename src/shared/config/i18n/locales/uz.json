@@ -657,5 +657,83 @@
     "osmTrack": "OSM yo'l",
     "centerLine": "o'qi",
     "invalidCoordinates": "Noto'g'ri koordinatalar formati"
+  },
+  "adminDashboard": {
+    "title": "Asosiy sahifa",
+    "periods": {
+      "today": "Bugun",
+      "currentWeek": "Joriy hafta",
+      "currentMonth": "Joriy oy",
+      "currentYear": "Joriy yil"
+    },
+    "filters": {
+      "allBranches": "Barcha tarmoqlar",
+      "allMtu": "Barcha MTU"
+    },
+    "statistics": {
+      "registeredLegalEntities": "Ro‘yxatdan o‘tgan yuridik shaxslar",
+      "totalApplications": "Jami arizalar",
+      "underReview": "Ko‘rib chiqilayotgan arizalar",
+      "technicalSpecificationsIssued": "Texnik shart berilgan",
+      "inConstruction": "Qurilish jarayonida",
+      "registeredCommunications": "Reyestrdagi kommunikatsiyalar",
+      "rejected": "Rad etilgan arizalar",
+      "deadlineIn3Days": "Muddati yaqin arizalar (3 kun)",
+      "deadlineIn10Days": "Muddati yaqin arizalar (10 kun)"
+    },
+    "regionsChart": {
+      "title": "Hududlar bo‘yicha arizalar",
+      "series": {
+        "inProgress": "Jarayonda",
+        "technicalSpecificationIssued": "Texnik shart berilgan",
+        "rejected": "Rad etilgan"
+      }
+    },
+    "regionsReport": {
+      "title": "Hududlar kesimida qisqacha hisobot",
+      "description": "Kommunikatsiyalar yo‘nalish o‘tgan har bir hududda hisoblanadi.",
+      "open": "Batafsil",
+      "columns": {
+        "name": "Temir yo‘l hududi",
+        "totalApplications": "Jami arizalar",
+        "underReview": "Ko‘rib chiqilmoqda",
+        "rejected": "Rad etilgan",
+        "technicalSpecificationsIssued": "Texnik shart berilgan",
+        "inConstruction": "Qurilishda",
+        "communications": "Kommunikatsiyalar"
+      }
+    },
+    "communicationTypes": {
+      "title": "Kommunikatsiya turlari",
+      "description": "Arizalar soni, turi bo‘yicha",
+      "total": "Barchasi",
+      "totalCount": "{{count}} ta",
+      "types": {
+        "electricCommunication": "Elektr aloqa",
+        "fiberOptic": "Optik tolali aloqa",
+        "powerSupply": "Elektr ta’minoti",
+        "waterPipes": "Suv va boshqa quvurlar",
+        "gasPipeline": "Gaz quvuri",
+        "other": "Boshqa"
+      }
+    },
+    "registryChart": {
+      "title": "Kommunikatsiya reestri",
+      "description": "Arxivdan reestrga qo‘shilgan ma’lumotlar"
+    },
+    "months": {
+      "jan": "Yan",
+      "feb": "Fev",
+      "mar": "Mar",
+      "apr": "Apr",
+      "may": "May",
+      "jun": "Iyn",
+      "jul": "Iyl",
+      "aug": "Avg",
+      "sep": "Sen",
+      "oct": "Okt",
+      "nov": "Noy",
+      "dec": "Dek"
+    }
   }
 }

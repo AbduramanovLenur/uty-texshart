@@ -1,0 +1,119 @@
+.regions-chart {
+  padding: 50px 24px 24px 8px;
+  background-color: var(--ant-color-fill-quaternary);
+  border-radius: var(--ant-border-radius-lg);
+  &__legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--ant-margin-sm);
+    margin-top: var(--ant-margin);
+    &-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      &::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+      }
+      &--inProgress::before {
+        background-color: var(--ant-lime-6);
+      }
+      &--technicalSpecificationIssued::before {
+        background-color: var(--ant-geekblue);
+      }
+      &--rejected::before {
+        background-color: var(--ant-red);
+      }
+    }
+    &-value {
+      font-size: var(--ant-font-size-sm);
+      line-height: 1.6;
+      color: var(--dark-65);
+    }
+  }
+  &__body {
+    position: relative;
+  }
+  &__grid,
+  &__axis {
+    position: relative;
+    margin-left: 84px;
+    margin-right: var(--ant-margin-lg);
+  }
+  &__grid {
+    position: absolute;
+    inset: -40px var(--ant-margin-lg) -36px 84px;
+    margin: 0;
+    &-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-left: 1px dashed var(--border-secondary);
+    }
+  }
+  &__rows {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--ant-margin-md);
+  }
+  &__row {
+    &-content {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+  }
+  &__label {
+    flex-shrink: 0;
+    width: 72px;
+    font-size: var(--ant-font-size-sm);
+    color: var(--dark-88);
+    text-align: right;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  &__track {
+    display: flex;
+    flex: 1;
+    gap: var(--ant-margin-xxs);
+    margin-right: var(--ant-margin-lg);
+    min-width: 0;
+  }
+  &__segment {
+    height: 28px;
+    border-radius: 48px;
+    flex-shrink: 1;
+    min-width: 0;
+    &--inProgress {
+      background: linear-gradient(90deg, #A0D911 0%, #BCD972 100%);
+    }
+    &--technicalSpecificationIssued {
+      background: linear-gradient(90deg, #2F54EB 0%, #607CF0 100%);
+    }
+    &--rejected {
+      background: linear-gradient(90deg, #FA541C 0%, #FF7C50 100%);
+    }
+  }
+  &__axis {
+    height: 20px;
+    margin-top: 48px;
+  }
+  &__tick {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    font-size: var(--ant-font-size-sm);
+    color: #0A0A0A;
+    &::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: calc(100% + 4px);
+      height: 8px;
+      border-left: 1px solid #0A0A0A;
+    }
+  }
+}

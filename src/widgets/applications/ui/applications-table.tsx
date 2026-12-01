@@ -7,7 +7,7 @@ import type { TFilterKey } from '../model/types/filter';
 import { mockApplications } from '../model/mock';
 import { useGetColumns } from './columns';
 
-import { type IApplication } from '@/entities/application';
+import { type IApplication } from '@entities/application';
 import { useTableFilters } from '@shared/lib';
 import { Paginator } from '@shared/ui';
 

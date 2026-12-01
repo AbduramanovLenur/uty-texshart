@@ -1,0 +1,92 @@
+.registry-chart {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: 1fr auto;
+  height: 100%;
+  min-height: 560px;
+  padding: var(--ant-padding-xl) var(--ant-padding-lg) var(--ant-padding-lg);
+  background-color: var(--ant-color-fill-quaternary);
+  border-radius: var(--ant-border-radius-lg);
+  &__y-axis {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    margin: -8px 0;
+  }
+  &__y-tick {
+    font-size: var(--ant-font-size-sm);
+    line-height: 1.6;
+    color: var(--dark-88);
+    text-align: right;
+    white-space: nowrap;
+    &::after {
+      content: '';
+      display: inline-block;
+      vertical-align: middle;
+      width: 4px;
+      margin-left: 4px;
+      border-top: 1px solid var(--dark-25);
+    }
+  }
+  &__plot {
+    position: relative;
+  }
+  &__grid-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 1px dashed var(--border-secondary);
+  }
+  &__bars,
+  &__x-axis {
+    display: grid;
+    grid-auto-columns: 1fr;
+    grid-auto-flow: column;
+  }
+  &__bars {
+    position: relative;
+    height: 100%;
+    align-items: end;
+  }
+  &__bar-wrapper {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100%;
+    padding: 0 2px;
+    border-left: 1px dashed var(--border-secondary);
+    &:last-child {
+      border-right: 1px dashed var(--border-secondary);
+    }
+  }
+  &__bar {
+    width: 100%;
+    border-radius: 18px;
+    background: linear-gradient(180deg, #74b4ff 0%, #2f88f5 100%);
+  }
+  &__x-axis {
+    grid-column: 2;
+  }
+  &__x-tick {
+    position: relative;
+    padding-top: 10px;
+    font-size: var(--ant-font-size-sm);
+    color: var(--dark-88);
+    text-align: center;
+    white-space: nowrap;
+    &::before,
+    &:last-child::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      height: 6px;
+      border-left: 1px solid var(--dark-25);
+    }
+    &::before {
+      left: 0;
+    }
+    &:last-child::after {
+      right: 0;
+    }
+  }
+}
