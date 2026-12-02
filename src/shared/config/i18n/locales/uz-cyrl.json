@@ -301,7 +301,8 @@
     "startConstruction": "Қурилишни бошланган деб белгилаш",
     "confirmConstructionCompletion": "Қурилиш якунланиши тасдиқлаш",
     "uploadConstructionAct": "Қурилишни далолатномасини юклаш",
-    "upload": "Юклаш"
+    "upload": "Юклаш",
+    "saveChanges": "Ўзгаришни сақлаш"
   },
   "headers": {
     "id": "ID",
@@ -598,6 +599,17 @@
       "pinflRequired": "ЖШШРни киритинг",
       "roleRequired": "Ролни танланг",
       "regionalDepartmentRequired": "Ҳудудий бўлимни танланг"
+    }
+  },
+  "editInformationModal": {
+    "title": "Маълумотни таҳрирлаш",
+    "fields": {
+      "phone": "Контакт рақами",
+      "phonePlaceholder": "Контакт рақамини киритинг"
+    },
+    "validation": {
+      "phoneRequired": "Контакт рақамини киритинг",
+      "phoneInvalid": "Телефон рақамини тўлиқ киритинг"
     }
   },
   "userStatuses": {
