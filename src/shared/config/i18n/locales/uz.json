@@ -2,116 +2,116 @@
   "applicationInfo": {
     "applicationNumber": "Ariza raqami",
     "comment": "Izoh",
-    "communicationType": "O‘tkazilishi rejalashtirilayotgan kommunikatsiya turi",
-    "crossingMethod": "O‘tkazish usuli",
-    "locationPhotos": "Kommunikatsiya o‘tkazilishi rejalashtirilayotgan joy rasmi",
+    "communicationType": "Ötkazilişi rejalaştirilayotgan kommunikatsiya turi",
+    "crossingMethod": "Ötkaziş usuli",
+    "locationPhotos": "Kommunikatsiya ötkazilişi rejalaştirilayotgan joy rasmi",
     "projectGoal": "Loyihaning maqsadi",
     "technicalParameters": "Muhandislik-texnik parametrlari"
   },
   "applicationsTimeline": {
     "steps": {
       "title": {
-        "submitted": "Ariza topshirildi",
-        "paymentDone": "To‘lov qilindi",
+        "submitted": "Ariza topşirildi",
+        "paymentDone": "Tölov qilindi",
         "applicationAccepted": "Ariza qabul qilindi",
-        "forwardedToRegional": "Hududiy bo‘limga yo‘naltirildi",
-        "actCreated": "Dalolatnoma shakllantirildi",
+        "forwardedToRegional": "Hududiy bölimga yönaltirildi",
+        "actCreated": "Dalolatnoma şakllantirildi",
         "actConfirmed": "Dalolatnoma tasdiqlandi",
-        "technicalConditionsIssued": "Texnik shart berildi",
-        "projectDocumentsUploaded": "Loyiha xujjatlari yuklandi",
-        "constructionPermitIssued": "Qurilishga ruxsat berildi",
-        "constructionStarted": "Qurilish boshlandi",
-        "constructionCompleted": "Qurilish yakunlandi",
-        "constructionActUploaded": "Qurilish bo‘yicha dalolatnoma yuklandi",
-        "constructionCompletionConfirmed": "Qurilish yakunlanishi tasdiqlandi",
+        "technicalConditionsIssued": "Texnik şart berildi",
+        "projectDocumentsUploaded": "Loyiha hujjatlari yuklandi",
+        "constructionPermitIssued": "Qurilişga ruxsat berildi",
+        "constructionStarted": "Quriliş boşlandi",
+        "constructionCompleted": "Quriliş yakunlandi",
+        "constructionActUploaded": "Quriliş böyiça dalolatnoma yuklandi",
+        "constructionCompletionConfirmed": "Quriliş yakunlanişi tasdiqlandi",
         "completedSuccessfully": "Muvaffaqiyatli yakunlandi"
       },
       "triggers": {
-        "downloadRejectionReason": "Rad etish dalolatnomasi ({{size}})",
+        "downloadRejectionReason": "Rad etiş dalolatnomasi ({{size}})",
         "downloadAct": "Dalolatnoma ({{size}})",
-        "downloadTechnicalSpecs": "Texnik shart ({{size}})",
-        "downloadProjectDocuments": "Loyiha xujjatlari ({{size}})",
-        "downloadConstructionAct": "Qurilish yakunida dalolatnomasi ({{size}})"
+        "downloadTechnicalSpecs": "Texnik şart ({{size}})",
+        "downloadProjectDocuments": "Loyiha hujjatlari ({{size}})",
+        "downloadConstructionAct": "Quriliş yakunida dalolatnomasi ({{size}})"
       },
       "rejects": {
         "rejected": "Rad etildi"
       }
     },
     "approvals": {
-      "regionalHead": "Hududiy bo‘lim boshlig‘i",
-      "pch": "PCH",
-      "ech": "ECH",
-      "shch": "SHCH",
-      "applicant": "Arizachi"
+      "regionalHead": "Hududiy bölim boşliği",
+      "pch": "PÇ",
+      "ech": "EÇ",
+      "shch": "ŞÇ",
+      "applicant": "Arizaçi"
     },
     "pending": "Kutilmoqda",
-    "formed": "Shakllantirdi",
+    "formed": "Şakllantirdi",
     "confirmed": "Tasdiqladi",
     "rejected": "Rad etildi"
   },
   "authentication": {
     "authPanel": {
-      "welcome": "Xush kelibsiz",
-      "signInPrompt": "Ishni boshlash uchun tizimga kiring",
+      "welcome": "Xuş kelibsiz",
+      "signInPrompt": "Işni boşlaş uçun tizimga kiring",
       "or": "Yoki",
-      "copyright": "© 2026 O‘zbekiston temir yo‘llari Tex-Shart"
+      "copyright": "© 2026 Özbekiston temir yöllari Tex-Shart"
     },
     "authPromo": {
-      "slogan": "Barcha jarayonlar — bir joyda",
-      "name": "O‘zbekiston temir yo‘llari Tex-Shart boshqaruv tizimi"
+      "slogan": "Barça jarayonlar — bir joyda",
+      "name": "Özbekiston temir yöllari Tex-Shart boşqaruv tizimi"
     },
     "eImzo": {
       "chooseKey": "E-IMZO kalitingizni tanlang",
-      "notRunning": "E-IMZO ishga tushirilmagan. Iltimos, E-IMZO dasturini yoqing",
-      "loadKeyFailed": "Kalitni yuklab bo‘lmadi",
-      "signFailed": "Imzo yaratib bo‘lmadi",
-      "wrongPassword": "Parol noto‘g‘ri. Qaytadan kiriting",
-      "attemptsExceeded": "Parol bir necha marta noto‘g‘ri kiritildi. Kalitni qaytadan tanlang",
+      "notRunning": "E-IMZO işga tuşirilmagan. Iltimos, E-IMZO dasturini yoqing",
+      "loadKeyFailed": "Kalitni yuklab bölmadi",
+      "signFailed": "Imzo yaratib bölmadi",
+      "wrongPassword": "Parol notöğri. Qaytadan kiriting",
+      "attemptsExceeded": "Parol bir neça marta notöğri kiritildi. Kalitni qaytadan tanlang",
       "director": "Direktor",
-      "pinfl": "JShShIR",
+      "pinfl": "JŞŞIR",
       "type": "Turi",
-      "legalEntity": "Yuridik shaxs",
-      "individual": "Jismoniy shaxs",
+      "legalEntity": "Yuridik şaxs",
+      "individual": "Jismoniy şaxs",
       "certificate": "Sertifikat",
-      "validityPeriod": "Amal qilish muddati",
+      "validityPeriod": "Amal qiliş muddati",
       "expired": "Muddati tugagan"
     },
     "myId": {
-      "signIn": "MyID orqali kirish"
+      "signIn": "MyID orqali kiriş"
     },
     "oneId": {
-      "signIn": "One ID orqali kirish"
+      "signIn": "One ID orqali kiriş"
     },
     "login": {
       "login": "Login",
       "loginPlaceholder": "Loginni kiriting",
       "password": "Parol",
       "passwordPlaceholder": "Parolni kiriting",
-      "submit": "Kirish",
+      "submit": "Kiriş",
       "loginRequired": "Loginni kiriting",
       "passwordRequired": "Parolni kiriting"
     }
   },
   "createApplication": {
     "bottom": {
-      "cancel": "Bekor qilish",
-      "continue": "Davom etish",
-      "submit": "Arizani jo’natish",
-      "back": "1-qadamga qaytish"
+      "cancel": "Bekor qiliş",
+      "continue": "Davom etiş",
+      "submit": "Arizani jönatiş",
+      "back": "1-qadamga qaytiş"
     },
     "form": {
       "comment": "Izoh",
       "commentPlaceholder": "Yozing",
-      "communicationType": "O’tkazilishi rejalashtirilayotgan komunikatsiya turi",
-      "crossingMethod": "Temir yo’ldan o’tkazish turi",
-      "locationPhotos": "Kommunikatsiya rejalashtirilayotgan joy rasmi",
+      "communicationType": "Ötkazilişi rejalaştirilayotgan kommunikatsiya turi",
+      "crossingMethod": "Temir yöldan ötkaziş turi",
+      "locationPhotos": "Kommunikatsiya rejalaştirilayotgan joy rasmi",
       "parametersTitle": "Muhandislik-texnik parametrlari",
-      "projectGoal": "Kommunikatsiyani o’tqazish maqsadi",
+      "projectGoal": "Kommunikatsiyani ötkaziş maqsadi",
       "selectPlaceholder": "Tanlang",
       "validation": {
         "communicationType": "Kommunikatsiya turini tanlang",
-        "crossingMethod": "O’tkazish turini tanlang",
-        "projectGoal": "O’tkazish maqsadini tanlang",
+        "crossingMethod": "Ötkaziş turini tanlang",
+        "projectGoal": "Ötkaziş maqsadini tanlang",
         "locationPhotos": "Joy rasmini yuklang",
         "comment": "Izoh kiriting",
         "coordinates": "Xaritada joyni belgilang"
@@ -119,7 +119,7 @@
     },
     "steps": {
       "step1": {
-        "content": "Ariza ma’lumotlarini to’ldiring",
+        "content": "Ariza maʼlumotlarini töldiring",
         "title": "1-qadam"
       },
       "step2": {
@@ -127,31 +127,31 @@
         "title": "2-qadam"
       }
     },
-    "title": "Yangi ariza yaratish",
+    "title": "Yangi ariza yaratiş",
     "top": {
-      "saveDraft": "Qoralamalarga qo’shish",
-      "title": "Ariza ma’lumotlarini to’ldiring"
+      "saveDraft": "Qoralamalarga qöşiş",
+      "title": "Ariza maʼlumotlarini töldiring"
     }
   },
   "dashboard": {
     "title": "Asosiy sahifa",
     "applicationDetails": {
-      "title": "Ariza ma’lumotlari",
+      "title": "Ariza maʼlumotlari",
       "process": "Jarayon",
       "details": "Batafsil"
     },
     "recentApplications": {
       "create": "Yangi ariza",
       "title": "Oxirgi arizalar",
-      "viewAll": "Barcha arizalarni ko’rish"
+      "viewAll": "Barça arizalarni köriş"
     },
     "statistics": {
       "draft": "Qoralama",
       "accepted": "Qabul qilindi",
-      "forwarded": "Yo‘naltirildi",
+      "forwarded": "Yönaltirildi",
       "actCreated": "Dalolatnoma tuzildi",
-      "technicalConditionsIssued": "Texnik shart berildi",
-      "inConstruction": "Qurilish jarayonida",
+      "technicalConditionsIssued": "Texnik şart berildi",
+      "inConstruction": "Quriliş jarayonida",
       "successful": "Muvaffaqiyatli",
       "rejected": "Rad qilindi"
     }
@@ -160,200 +160,200 @@
     "searchPlaceholder": "Qidiruv"
   },
   "imageUpload": {
-    "add": "Rasm qo’shish",
+    "add": "Rasm qöşiş",
     "dropzoneSubtitle": "JPG, PNG formatlar qabul qilinadi",
-    "dropzoneTitle": "Bu yerga bosing yoki rasmlarni shu yerga tashlang",
-    "remove": "O‘chirish"
+    "dropzoneTitle": "Bu yerga bosing yoki rasmlarni şu yerga taşlang",
+    "remove": "Öçiriş"
   },
   "language": {
-    "uz": "O‘zbekcha",
+    "uz": "Özbekça",
     "uz-Cyrl": "Ўзбекча",
     "ru": "Русский",
-    "uzShort": "O‘z",
+    "uzShort": "Öz",
     "uz-CyrlShort": "Ўз",
     "ruShort": "Ру"
   },
   "leaveConfirmModal": {
-    "title": "Chiqmoqchimisiz?",
-    "description": "Arizada siz to\u0027ldirgan ma\u0027lumotlaringiz o\u0027chib ketadi",
-    "continue": "Ha, chiqish"
+    "title": "Çiqmoqçimisiz?",
+    "description": "Arizada siz töldirgan maʼlumotlaringiz öçib ketadi",
+    "continue": "Ha, çiqiş"
   },
   "signApplicationModal": {
-    "title": "Ariza berishni e-imzo orqali tasdiqlang"
+    "title": "Ariza berişni E-IMZO orqali tasdiqlang"
   },
   "logoutConfirm": {
-    "title": "Akkauntdan chiqmoqchimisiz?",
-    "description": "Haqiqatan ham akkauntdan chiqmoqchimisiz?",
-    "confirm": "Chiqish",
-    "cancel": "Bekor qilish"
+    "title": "Akkauntdan çiqmoqçimisiz?",
+    "description": "Haqiqatan ham akkauntdan çiqmoqçimisiz?",
+    "confirm": "Çiqiş",
+    "cancel": "Bekor qiliş"
   },
   "notifications": {
     "page": {
-      "title": "Bildirishnomalar",
-      "markAllRead": "Barchasini o‘qilgan deb belgilash"
+      "title": "Bildirişnomalar",
+      "markAllRead": "Barçasini öqilgan deb belgilaş"
     },
     "popover": {
-      "title": "Bildirishnomalar",
-      "newCount_other": "{{count}} ta yangi bildirishnoma",
-      "viewAll": "Barchasini ko‘rish"
+      "title": "Bildirişnomalar",
+      "newCount_other": "{{count}} ta yangi bildirişnoma",
+      "viewAll": "Barçasini köriş"
     }
   },
   "profile": {
     "page": "Profil sahifasi",
     "company": "Profil",
-    "pinfl": "JSHSHR",
-    "director": "Rahbar ism-sharifi",
+    "pinfl": "JŞŞR",
+    "director": "Rahbar ism-şarifi",
     "phone": "Kontakt raqami",
     "address": "Manzil",
-    "upload": "Yuklash",
-    "logout": "Chiqish",
+    "upload": "Yuklaş",
+    "logout": "Çiqiş",
     "tabs": {
-      "info": "Profil ma'lumotlari",
+      "info": "Profil maʼlumotlari",
       "sessionsHistory": "Seanslar tarixi"
     }
   },
   "sidebar": {
     "dashboard": "Asosiy sahifa",
     "applications": "Arizalar",
-    "workflow": "Ish jarayoni",
-    "technicalSpecs": "Texnik shartlar",
+    "workflow": "Iş jarayoni",
+    "technicalSpecs": "Texnik şartlar",
     "gisAndRegistry": "GIS va reestr",
-    "internalGis": "Ichki GIS",
+    "internalGis": "Içki GIS",
     "comm_registry": "Kommunikatsiya reestri",
-    "administration": "Ma\u0027muriyat",
-    "users": "Foydalanuvchilar",
+    "administration": "Maʼmuriyat",
+    "users": "Foydalanuvçilar",
     "roles": "Rollar",
-    "references": "Ma\u0027lumotnomalar",
+    "references": "Maʼlumotnomalar",
     "regionsMtu": "Hududlar va MTU",
     "logs": "Tizim jurnali",
     "settings": "Sozlamalar",
-    "paymentHistory": "To’lovlar tarixi"
+    "paymentHistory": "Tölovlar tarixi"
   },
   "application": {
     "breadcrumbs": {
       "applications": "Arizalarim",
-      "details": "Ariza haqida ma\u0027lumot"
+      "details": "Ariza haqida maʼlumot"
     },
     "tabs": {
-      "info": "Ariza haqida ma\u0027lumot",
-      "map": "Xaritada ko\u0027rish",
-      "applicantInfo": "Arizachi ma\u0027lumotlari",
-      "documents": "Xujjatlar"
+      "info": "Ariza haqida maʼlumot",
+      "map": "Xaritada köriş",
+      "applicantInfo": "Arizaçi maʼlumotlari",
+      "documents": "Hujjatlar"
     }
   },
   "applications": {
     "title": "Arizalarim",
-    "create": "Yangi ariza yaratish"
+    "create": "Yangi ariza yaratiş"
   },
   "statuses": {
     "draft": "Qoralama",
-    "submitted": "Ariza topshirildi",
-    "paymentDone": "To‘lov qilindi",
+    "submitted": "Ariza topşirildi",
+    "paymentDone": "Tölov qilindi",
     "accepted": "Ariza qabul qilindi",
-    "forwarded": "Yo‘naltirildi",
+    "forwarded": "Yönaltirildi",
     "actCreated": "Dalolatnoma tuzildi",
     "actConfirmed": "Dalolatnoma tasdiqlandi",
-    "technicalConditionsIssued": "Texnik-shart berildi",
-    "projectDocumentsUploaded": "Loyiha xujjatlari yuklandi",
-    "constructionPermitIssued": "Qurilishga ruxsat berildi",
-    "constructionStarted": "Qurilish boshlandi",
-    "constructionCompleted": "Qurilish yakunlandi",
-    "constructionActUploaded": "Qurilish dalolatnoma yuklandi",
+    "technicalConditionsIssued": "Texnik-şart berildi",
+    "projectDocumentsUploaded": "Loyiha hujjatlari yuklandi",
+    "constructionPermitIssued": "Qurilişga ruxsat berildi",
+    "constructionStarted": "Quriliş boşlandi",
+    "constructionCompleted": "Quriliş yakunlandi",
+    "constructionActUploaded": "Quriliş dalolatnoma yuklandi",
     "completed": "Ariza yakunlandi",
     "rejected": "Rad etildi"
   },
   "placeholders": {
     "applicationId": "Ariza ID raqamini kiriting",
-    "paymentId": "To‘lov ID raqamini kiriting",
-    "technicalSpecificationId": "Texnik shart ID raqamini kiriting",
+    "paymentId": "Tölov ID raqamini kiriting",
+    "technicalSpecificationId": "Texnik şart ID raqamini kiriting",
     "communicationRegisterId": "Kommunikatsiya ID raqamini kiriting",
-    "applicant": "Arizachini kiriting",
-    "clear": "Tozalash",
-    "search": "Qidirish",
-    "user": "Foydalanuvchini kiriting",
-    "pinfl": "JSHSHIRni kiriting",
+    "applicant": "Arizaçini kiriting",
+    "clear": "Tozalaş",
+    "search": "Qidiriş",
+    "user": "Foydalanuvçini kiriting",
+    "pinfl": "JŞŞIRni kiriting",
     "time": "Vaqtni kiriting",
     "ipAddress": "IP-manzilni kiriting"
   },
   "actions": {
-    "view": "Ko‘rish",
-    "close": "Yopish",
-    "download": "Yuklab olish",
-    "downloadSize": "Yuklab olish {{size}}",
-    "downloadFile": "Yuklash",
-    "confirm": "Tasdiqlash",
-    "cancel": "Bekor qilish",
-    "delete": "O‘chirish",
+    "view": "Köriş",
+    "close": "Yopiş",
+    "download": "Yuklab oliş",
+    "downloadSize": "Yuklab oliş {{size}}",
+    "downloadFile": "Yuklaş",
+    "confirm": "Tasdiqlaş",
+    "cancel": "Bekor qiliş",
+    "delete": "Öçiriş",
     "more": "Batafsil",
-    "print": "Chop etish",
-    "share": "Ulashish",
-    "edit": "O‘zgartirish",
-    "editApplication": "Arizani o‘zgartirish",
+    "print": "Çop etiş",
+    "share": "Ulaşiş",
+    "edit": "Özgartiriş",
+    "editApplication": "Arizani özgartiriş",
     "import": "Import",
-    "reject": "Rad etish",
-    "forwardToRegional": "Hududiy bo‘limga yo‘naltirish",
-    "confirmAct": "Dalolatnomani tasdiqlash",
-    "assignEmployee": "Hodim biriktirish",
-    "issueTechnicalSpecification": "Texnik-shart berish",
-    "allowConstruction": "Qurilish boshlashga ruxsat berish",
-    "uploadProjectFiles": "Loyiha xujjatlari yuklash",
-    "grantConstructionPermit": "Qurilishga ruxsat berish",
-    "startConstruction": "Qurilishni boshlangan deb belgilash",
-    "confirmConstructionCompletion": "Qurilish yakunlanishi tasdiqlash",
-    "uploadConstructionAct": "Qurilishni dalolatnomasini yuklash",
-    "upload": "Yuklash"
+    "reject": "Rad etiş",
+    "forwardToRegional": "Hududiy bölimga yönaltiriş",
+    "confirmAct": "Dalolatnomani tasdiqlaş",
+    "assignEmployee": "Xodim biriktiriş",
+    "issueTechnicalSpecification": "Texnik-şart beriş",
+    "allowConstruction": "Quriliş boşlaşga ruxsat beriş",
+    "uploadProjectFiles": "Loyiha hujjatlari yuklaş",
+    "grantConstructionPermit": "Qurilişga ruxsat beriş",
+    "startConstruction": "Qurilişni boşlangan deb belgilaş",
+    "confirmConstructionCompletion": "Quriliş yakunlanişi tasdiqlaş",
+    "uploadConstructionAct": "Qurilişni dalolatnomasini yuklaş",
+    "upload": "Yuklaş"
   },
   "headers": {
     "id": "ID",
     "number": "N",
     "applicationId": "Ariza ID",
-    "paymentId": "To‘lov ID",
-    "invoice": "Invoice raqami",
+    "paymentId": "Tölov ID",
+    "invoice": "Invoys raqami",
     "date": "Sana",
     "time": "Vaqt",
     "ipAddress": "IP-manzil",
-    "user": "Foydalanuvchi",
-    "network": "Muhandislik tarmog‘i",
+    "user": "Foydalanuvçi",
+    "network": "Muhandislik tarmoği",
     "mtu": "MTU / km, pk",
     "status": "Status",
-    "dateUpdate": "Sana / yangilanish",
+    "dateUpdate": "Sana / yangilaniş",
     "action": "Harakat",
-    "technicalSpecificationId": "Texnik shart ID",
-    "applicant": "Arizachi",
-    "validUntil": "Amal qilish",
+    "technicalSpecificationId": "Texnik şart ID",
+    "applicant": "Arizaçi",
+    "validUntil": "Amal qiliş",
     "signedAt": "Imzolangan",
     "role": "Roli",
     "userMtu": "MTU",
-    "pinfl": "JSHSHIR",
-    "lastLogin": "Oxirgi kirish",
+    "pinfl": "JŞŞIR",
+    "lastLogin": "Oxirgi kiriş",
     "communicationTypes": "Kommunikatsiya turlari",
     "communicationType": "Kommunikatsiya turi",
-    "crossingMethod": "O‘tkazish usuli",
-    "crossingMethods": "O‘tkazish usullari",
+    "crossingMethod": "Ötkaziş usuli",
+    "crossingMethods": "Ötkaziş usullari",
     "technicalParameter": "Muhandislik-texnik parametr",
     "mtuId": "MTU ID",
     "mtuName": "MTU nomi",
-    "companyId": "Tashkilot ID",
-    "companyType": "Tashkilot turi",
-    "companyName": "Tashkilot nomi",
-    "organizationId": "Tashkilot ID",
-    "organizationType": "Tashkilot turi",
-    "organizationName": "Tashkilot nomi",
+    "companyId": "Taşkilot ID",
+    "companyType": "Taşkilot turi",
+    "companyName": "Taşkilot nomi",
+    "organizationId": "Taşkilot ID",
+    "organizationType": "Taşkilot turi",
+    "organizationName": "Taşkilot nomi",
     "kmPk": "km/pk",
-    "details": "Details"
+    "details": "Batafsil"
   },
   "summary_other": "Jami {{count}} ta ariza topildi",
   "incomingApplications": {
     "title": "Arizalar"
   },
   "paymentHistory": {
-    "title": "To’lovlar tarixi"
+    "title": "Tölovlar tarixi"
   },
   "userInfo": {
-    "title": "Arizachi ma\u0027lumotlari",
-    "name": "Arizachi",
+    "title": "Arizaçi maʼlumotlari",
+    "name": "Arizaçi",
     "inn": "INN",
-    "director": "Rahbar ism-sharifi",
+    "director": "Rahbar ism-şarifi",
     "phone": "Kontakt raqami",
     "address": "Manzil",
     "idCard": "ID karta",
@@ -365,55 +365,55 @@
   },
   "processModal": {
     "title": "Jarayon",
-    "viewDetails": "Batafsil ko\u0027rish"
+    "viewDetails": "Batafsil köriş"
   },
   "invoiceModal": {
     "title": "Invoys",
-    "backToMain": "Bosh sahifaga qaytish"
+    "backToMain": "Boş sahifaga qaytiş"
   },
   "technicalSpecifications": {
-    "title": "Texnik shartlar",
+    "title": "Texnik şartlar",
     "modal": {
       "applicationNumber": "Ariza raqami",
       "signedAt": "{{date}} da imzolangan",
-      "validUntil": "{{date}} gacha amal qiladi"
+      "validUntil": "{{date}} gaça amal qiladi"
     }
   },
   "users": {
-    "title": "Foydalanuvchilar",
-    "create": "Yangi foydalanuvchi",
+    "title": "Foydalanuvçilar",
+    "create": "Yangi foydalanuvçi",
     "breadcrumbs": {
-      "users": "Foydalanuvchilar",
-      "userDetails": "Foydalanuvchi ma'lumotlari"
+      "users": "Foydalanuvçilar",
+      "userDetails": "Foydalanuvçi maʼlumotlari"
     },
     "tabs": {
-      "info": "Foydalanuvchi ma'lumotlari"
+      "info": "Foydalanuvçi maʼlumotlari"
     },
     "card": {
-      "title": "Asosiy ma'lumotlar",
-      "pinfl": "JSHSHR",
-      "fullName": "Foydalanuvchi ismi-sharifi",
+      "title": "Asosiy maʼlumotlar",
+      "pinfl": "JŞŞR",
+      "fullName": "Foydalanuvçi ismi-şarifi",
       "phone": "Telefon",
-      "regionalDepartment": "Hududiy bo'lim",
+      "regionalDepartment": "Hududiy bölim",
       "role": "Rol",
       "position": "Lavozim",
-      "email": "Email",
+      "email": "Elektron poçta",
       "comment": "Izoh"
     }
   },
   "logs": {
     "title": "Tizim jurnali",
     "statuses": {
-      "view": "View",
-      "create": "Create",
-      "modify": "Modify"
+      "view": "Köriş",
+      "create": "Yaratiş",
+      "modify": "Özgartiriş"
     }
   },
   "roles": {
     "title": "Rollar",
     "create": "Yangi rol",
     "systemRole": "Tizim roli",
-    "usersCount": "{{count}} foydalanuvchi",
+    "usersCount": "{{count}} foydalanuvçi",
     "headers": {
       "module": "Modul",
       "permission": "Ruxsatlar"
@@ -423,36 +423,36 @@
   "communicationsRegister": {
     "title": "Kommunikatsiya reestri",
     "create": "Yangi qayd",
-    "noTechnicalSpecification": "Texshart yo‘q",
+    "noTechnicalSpecification": "Texşart yöq",
     "today": "Bugun",
     "currentWeek": "Joriy hafta",
     "currentMonth": "Joriy oy",
     "currentYear": "Joriy yil"
   },
   "referenceData": {
-    "title": "Ma’lumotnomalar",
-    "create": "Yangi ma’lumot",
+    "title": "Maʼlumotnomalar",
+    "create": "Yangi maʼlumot",
     "tabs": {
       "communicationTypes": "Kommunikatsiya turlari",
-      "crossingMethods": "O‘tkazish usullari",
+      "crossingMethods": "Ötkaziş usullari",
       "technicalParameters": "Muhandislik-texnik parametrlar"
     }
   },
   "mtuAndCompanies": {
-    "title": "MTU va tashkilotlar",
-    "create": "Yangi ma'lumot qo'shish",
+    "title": "MTU va taşkilotlar",
+    "create": "Yangi maʼlumot qöşiş",
     "tabs": {
       "mtu": "MTU",
-      "companies": "Tashkilotlar",
-      "privateBranches": "Hususiy shahobchalar"
+      "companies": "Taşkilotlar",
+      "privateBranches": "Xususiy şahobçalar"
     }
   },
   "mtuAndCompaniesModal": {
-    "title": "Yangi ma’lumot qo‘shish",
-    "titleEdit": "Ma’lumotni tahrirlash",
+    "title": "Yangi maʼlumot qöşiş",
+    "titleEdit": "Maʼlumotni tahrirlaş",
     "fields": {
-      "type": "Ma’lumot turi",
-      "companyType": "Tashkilot turi",
+      "type": "Maʼlumot turi",
+      "companyType": "Taşkilot turi",
       "name": "Nomi",
       "namePlaceholder": "Nomini yozing",
       "kmPk": "Km-pk",
@@ -460,109 +460,109 @@
       "mtuName": "MTU"
     },
     "validation": {
-      "typeRequired": "Ma’lumot turini tanlang",
-      "companyTypeRequired": "Tashkilot turini tanlang",
+      "typeRequired": "Maʼlumot turini tanlang",
+      "companyTypeRequired": "Taşkilot turini tanlang",
       "mtuRequired": "MTUni tanlang"
     }
   },
   "referenceDataModal": {
-    "title": "Yangi ma’lumot qo‘shish",
-    "titleEdit": "Ma’lumotni tahrirlash",
+    "title": "Yangi maʼlumot qöşiş",
+    "titleEdit": "Maʼlumotni tahrirlaş",
     "fields": {
-      "referenceType": "Ma’lumot turi",
+      "referenceType": "Maʼlumot turi",
       "communicationType": "Kommunikatsiya turini tanlang",
-      "crossingMethod": "O‘tkazish usulini tanlang",
+      "crossingMethod": "Ötkaziş usulini tanlang",
       "name": "Nomi",
       "namePlaceholder": "Nomini yozing",
-      "measurementUnit": "O‘lchov birligi",
-      "measurementUnitPlaceholder": "O‘lchov birligi",
-      "hasMultipleOptions": "Bir nechta variantlar bor",
+      "measurementUnit": "Ölçov birligi",
+      "measurementUnitPlaceholder": "Ölçov birligi",
+      "hasMultipleOptions": "Bir neçta variantlar bor",
       "optionPlaceholder": "Variant {{index}}"
     },
     "validation": {
-      "referenceTypeRequired": "Ma’lumot turini tanlang",
+      "referenceTypeRequired": "Maʼlumot turini tanlang",
       "communicationTypeRequired": "Kommunikatsiya turini tanlang",
-      "crossingMethodRequired": "O‘tkazish usulini tanlang"
+      "crossingMethodRequired": "Ötkaziş usulini tanlang"
     },
     "actions": {
-      "addOption": "Qo‘shish"
+      "addOption": "Qöşiş"
     }
   },
   "forwardApplicationModal": {
-    "title": "Hududiy bo‘limga yo‘naltirish",
+    "title": "Hududiy bölimga yönaltiriş",
     "fields": {
-      "regionalDepartment": "Hududiy bo‘lim",
+      "regionalDepartment": "Hududiy bölim",
       "selectPlaceholder": "Tanlang"
     },
     "validation": {
-      "regionalDepartmentRequired": "Hududiy bo‘limni tanlang"
+      "regionalDepartmentRequired": "Hududiy bölimni tanlang"
     }
   },
   "rejectApplicationModal": {
-    "title": "Rad etish",
+    "title": "Rad etiş",
     "fields": {
-      "file": "Rad etish dalolatnomasi"
+      "file": "Rad etiş dalolatnomasi"
     },
     "validation": {
-      "fileRequired": "Rad etish dalolatnomasini yuklang"
+      "fileRequired": "Rad etiş dalolatnomasini yuklang"
     }
   },
   "confirmActModal": {
-    "title": "Dalolatnomani tasdiqlash",
+    "title": "Dalolatnomani tasdiqlaş",
     "fields": {
       "comment": "Izoh",
       "commentPlaceholder": "Izoh yozing"
     }
   },
   "assignEmployeeModal": {
-    "title": "Hodim biriktirish",
+    "title": "Xodim biriktiriş",
     "fields": {
-      "employee": "Hodim",
+      "employee": "Xodim",
       "employeePlaceholder": "Tanlang"
     },
     "validation": {
-      "employeeRequired": "Hodimni tanlang"
+      "employeeRequired": "Xodimni tanlang"
     }
   },
   "uploadTechnicalSpecificationModal": {
-    "title": "Texnik-shartni yuklash",
+    "title": "Texnik-şartni yuklaş",
     "fields": {
-      "file": "Texnik-shartni yuklang"
+      "file": "Texnik-şartni yuklang"
     },
     "validation": {
-      "fileRequired": "Texnik-shartni yuklang"
+      "fileRequired": "Texnik-şartni yuklang"
     }
   },
   "allowConstructionModal": {
-    "title": "Qurilish boshlashga ruxsat berish",
+    "title": "Quriliş boşlaşga ruxsat beriş",
     "fields": {
-      "file": "Qurilish smetasini yuklang"
+      "file": "Quriliş smetasini yuklang"
     },
     "validation": {
-      "fileRequired": "Qurilish smetasini yuklang"
+      "fileRequired": "Quriliş smetasini yuklang"
     }
   },
   "uploadProjectFilesModal": {
-    "title": "Loyiha xujjatlari yuklash",
+    "title": "Loyiha hujjatlari yuklaş",
     "fields": {
-      "file": "Loyiha xujjatlari (ZIP fayl ko‘rinishda)"
+      "file": "Loyiha hujjatlari (ZIP fayl körinişda)"
     },
     "validation": {
-      "fileRequired": "Loyiha xujjatlarini yuklang",
-      "onlyZip": "Faqat ZIP formatidagi faylni yuklash mumkin"
+      "fileRequired": "Loyiha hujjatlarini yuklang",
+      "onlyZip": "Faqat ZIP formatidagi faylni yuklaş mumkin"
     }
   },
   "uploadConstructionActModal": {
-    "title": "Qurilishni dalolatnomasini yuklash",
+    "title": "Qurilişni dalolatnomasini yuklaş",
     "fields": {
-      "file": "Qurilishni dalolatnomasi"
+      "file": "Qurilişni dalolatnomasi"
     },
     "validation": {
-      "fileRequired": "Qurilishni dalolatnomasini yuklang"
+      "fileRequired": "Qurilişni dalolatnomasini yuklang"
     }
   },
   "createRoleModal": {
-    "title": "Yangi rol qo'shish",
+    "title": "Yangi rol qöşiş",
     "fields": {
       "name": "Nomi",
       "namePlaceholder": "Rol nomini yozing",
@@ -574,30 +574,30 @@
     }
   },
   "createUserModal": {
-    "title": "Yangi foydalanuvchi qo‘shish",
-    "titleEdit": "Foydalanuvchini tahrirlash",
+    "title": "Yangi foydalanuvçi qöşiş",
+    "titleEdit": "Foydalanuvçini tahrirlaş",
     "fields": {
-      "pinfl": "JSHSHR",
-      "pinflPlaceholder": "Foydalanuvchi JSHSHRini yozing",
-      "fullName": "Foydalanuvchi ismi-sharifi",
-      "fullNamePlaceholder": "Foydalanuvchi ismi-sharifi",
+      "pinfl": "JŞŞR",
+      "pinflPlaceholder": "Foydalanuvçi JŞŞRini yozing",
+      "fullName": "Foydalanuvçi ismi-şarifi",
+      "fullNamePlaceholder": "Foydalanuvçi ismi-şarifi",
       "position": "Lavozim",
-      "positionPlaceholder": "Foydalanuvchi lavozimi",
+      "positionPlaceholder": "Foydalanuvçi lavozimi",
       "role": "Rol",
-      "regionalDepartment": "Hududiy bo‘lim",
+      "regionalDepartment": "Hududiy bölim",
       "selectPlaceholder": "Tanlang",
       "phone": "Telefon raqam",
       "phonePlaceholder": "Telefon raqami",
-      "email": "Email",
-      "emailPlaceholder": "Emaili",
-      "telegramNotifications": "Telegram bot xabarnomani yoqish",
+      "email": "Elektron poçta",
+      "emailPlaceholder": "Elektron poçtasi",
+      "telegramNotifications": "Telegram bot xabarnomani yoqiş",
       "comment": "Izoh",
       "commentPlaceholder": "Izoh yozing"
     },
     "validation": {
-      "pinflRequired": "JSHSHRni kiriting",
+      "pinflRequired": "JŞŞRni kiriting",
       "roleRequired": "Rolni tanlang",
-      "regionalDepartmentRequired": "Hududiy bo‘limni tanlang"
+      "regionalDepartmentRequired": "Hududiy bölimni tanlang"
     }
   },
   "userStatuses": {
@@ -605,65 +605,65 @@
     "inactive": "Nofaol"
   },
   "register": {
-    "illustration": "Illustratsiya",
+    "illustration": "Illyustratsiya",
     "contacts": {
-      "title": "Xush kelibsiz,\n{{name}}",
-      "subtitle": "Davom etish uchun shartlarga rozilik\nbildiring va telefon raqamingizni tasdiqlang",
+      "title": "Xuş kelibsiz,\n{{name}}",
+      "subtitle": "Davom etiş uçun şartlarga rozilik\nbildiring va telefon raqamingizni tasdiqlang",
       "phoneLabel": "Telefon raqamingiz",
       "phonePlaceholder": "00 000 00 00",
-      "emailLabel": "Email manzilingiz",
-      "emailPlaceholder": "Email pochtangiz",
-      "termsLink": "Platforma shartlariga",
+      "emailLabel": "Elektron poçta manzilingiz",
+      "emailPlaceholder": "Elektron poçtangiz",
+      "termsLink": "Platforma şartlariga",
       "termsAgreement": "rozilik bildiraman"
     },
     "sms": {
       "title": "Raqamingizni tasdiqlang",
-      "subtitle": "{{phone}} raqamiga SMS kod jo‘natdik",
+      "subtitle": "{{phone}} raqamiga SMS kod jönatdik",
       "codeLabel": "SMS kod",
       "codePlaceholder": "Kodni kiriting"
     },
     "success": {
       "title": "Raqamingiz tasdiqlandi",
-      "subtitle": "Asosiy sahifa ochilmoqda...."
+      "subtitle": "Asosiy sahifa oçilmoqda...."
     },
     "actions": {
-      "back": "Orqaga qaytish",
-      "continue": "Davom etish"
+      "back": "Orqaga qaytiş",
+      "continue": "Davom etiş"
     },
     "termsModal": {
-      "title": "Platforma shartlari"
+      "title": "Platforma şartlari"
     },
     "validation": {
       "phoneRequired": "Telefon raqamingizni kiriting",
-      "phoneInvalid": "Telefon raqamini to‘liq kiriting",
-      "emailInvalid": "Email manzilini to‘g‘ri kiriting",
-      "agreed": "Platforma shartlariga rozilik bildiring",
+      "phoneInvalid": "Telefon raqamini töliq kiriting",
+      "emailInvalid": "Elektron poçta manzilini toğri kiriting",
+      "agreed": "Platforma şartlariga rozilik bildiring",
       "smsRequired": "SMS kodni kiriting"
     }
   },
   "map": {
-    "allRegions": "Barcha hududlar",
-    "railwayRegions": "Temir yo'l hududlari ({{count}})",
-    "regions": "Viloyat chegaralari ({{count}})",
+    "allRegions": "Barça hududlar",
+    "railwayRegions": "Temir yöl hududlari ({{count}})",
+    "regions": "Viloyat çegaralari ({{count}})",
     "stationsAndStops": "Stansiya va bekatlar",
     "schema": "Sxema",
-    "street": "Ko'cha",
-    "satellite": "Suniy yo'ldosh",
+    "street": "Köça",
+    "satellite": "Sunʼiy yöldoş",
     "selectedPoint": "Belgilangan nuqta",
-    "locate": "Joylash",
+    "locate": "Joylaş",
     "copied": "Koordinatalar nusxalandi",
     "emptyPointTitle": "Nuqta belgilanmagan",
     "emptyPointDescription": "Xaritadan nuqtani tanlang yoki koordinatalarni kiriting",
     "coordinatesPlaceholder": "Masalan: 39.215561, 65.217753",
-    "trackName": "Yo'l nomi",
+    "trackName": "Yöl nomi",
     "gauge": "Iz kengligi",
-    "railwayRegion": "Temir yo'l hududi",
-    "regionAndDistrict": "Viloyat, tuman/shaxar",
+    "railwayRegion": "Temir yöl hududi",
+    "regionAndDistrict": "Viloyat, tuman/şahar",
     "distanceFromClick": "Bosilgan joydan",
-    "snappedToTrack": "izga yopishtirildi",
-    "osmTrack": "OSM yo'l",
-    "centerLine": "o'qi",
-    "invalidCoordinates": "Noto'g'ri koordinatalar formati"
+    "snappedToTrack": "izga yopiştirildi",
+    "osmTrack": "OSM yöl",
+    "centerLine": "öqi",
+    "invalidCoordinates": "Notöğri koordinatalar formati"
   },
   "adminDashboard": {
     "title": "Asosiy sahifa",
@@ -674,59 +674,59 @@
       "currentYear": "Joriy yil"
     },
     "filters": {
-      "allBranches": "Barcha tarmoqlar",
-      "allMtu": "Barcha MTU"
+      "allBranches": "Barça tarmoqlar",
+      "allMtu": "Barça MTU"
     },
     "statistics": {
-      "registeredLegalEntities": "Ro‘yxatdan o‘tgan yuridik shaxslar",
+      "registeredLegalEntities": "Röyxatdan ötgan yuridik şaxslar",
       "totalApplications": "Jami arizalar",
-      "underReview": "Ko‘rib chiqilayotgan arizalar",
-      "technicalSpecificationsIssued": "Texnik shart berilgan",
-      "inConstruction": "Qurilish jarayonida",
+      "underReview": "Körib çiqilayotgan arizalar",
+      "technicalSpecificationsIssued": "Texnik şart berilgan",
+      "inConstruction": "Quriliş jarayonida",
       "registeredCommunications": "Reyestrdagi kommunikatsiyalar",
       "rejected": "Rad etilgan arizalar",
       "deadlineIn3Days": "Muddati yaqin arizalar (3 kun)",
       "deadlineIn10Days": "Muddati yaqin arizalar (10 kun)"
     },
     "regionsChart": {
-      "title": "Hududlar bo‘yicha arizalar",
+      "title": "Hududlar böyiça arizalar",
       "series": {
         "inProgress": "Jarayonda",
-        "technicalSpecificationIssued": "Texnik shart berilgan",
+        "technicalSpecificationIssued": "Texnik şart berilgan",
         "rejected": "Rad etilgan"
       }
     },
     "regionsReport": {
-      "title": "Hududlar kesimida qisqacha hisobot",
-      "description": "Kommunikatsiyalar yo‘nalish o‘tgan har bir hududda hisoblanadi.",
+      "title": "Hududlar kesimida qisqaça hisobot",
+      "description": "Kommunikatsiyalar yönaliş ötgan har bir hududda hisoblanadi.",
       "open": "Batafsil",
       "columns": {
-        "name": "Temir yo‘l hududi",
+        "name": "Temir yöl hududi",
         "totalApplications": "Jami arizalar",
-        "underReview": "Ko‘rib chiqilmoqda",
+        "underReview": "Körib çiqilmoqda",
         "rejected": "Rad etilgan",
-        "technicalSpecificationsIssued": "Texnik shart berilgan",
-        "inConstruction": "Qurilishda",
+        "technicalSpecificationsIssued": "Texnik şart berilgan",
+        "inConstruction": "Qurilişda",
         "communications": "Kommunikatsiyalar"
       }
     },
     "communicationTypes": {
       "title": "Kommunikatsiya turlari",
-      "description": "Arizalar soni, turi bo‘yicha",
-      "total": "Barchasi",
+      "description": "Arizalar soni, turi böyiça",
+      "total": "Barçasi",
       "totalCount": "{{count}} ta",
       "types": {
         "electricCommunication": "Elektr aloqa",
         "fiberOptic": "Optik tolali aloqa",
-        "powerSupply": "Elektr ta’minoti",
-        "waterPipes": "Suv va boshqa quvurlar",
+        "powerSupply": "Elektr taʼminoti",
+        "waterPipes": "Suv va boşqa quvurlar",
         "gasPipeline": "Gaz quvuri",
-        "other": "Boshqa"
+        "other": "Boşqa"
       }
     },
     "registryChart": {
       "title": "Kommunikatsiya reestri",
-      "description": "Arxivdan reestrga qo‘shilgan ma’lumotlar"
+      "description": "Arxivdan reestrga qöşilgan maʼlumotlar"
     },
     "months": {
       "jan": "Yan",
@@ -734,8 +734,8 @@
       "mar": "Mar",
       "apr": "Apr",
       "may": "May",
-      "jun": "Iyn",
-      "jul": "Iyl",
+      "jun": "Iyun",
+      "jul": "Iyul",
       "aug": "Avg",
       "sep": "Sen",
       "oct": "Okt",
