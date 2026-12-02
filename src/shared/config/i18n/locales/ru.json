@@ -66,6 +66,7 @@
     },
     "eImzo": {
       "chooseKey": "Выберите ключ E-IMZO",
+      "notRunning": "E-IMZO не запущен. Пожалуйста, включите программу E-IMZO",
       "director": "Директор",
       "pinfl": "ПИНФЛ",
       "type": "Тип",

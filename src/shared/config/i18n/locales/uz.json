@@ -62,6 +62,7 @@
     },
     "eImzo": {
       "chooseKey": "E-IMZO kalitingizni tanlang",
+      "notRunning": "E-IMZO ishga tushirilmagan. Iltimos, E-IMZO dasturini yoqing",
       "director": "Direktor",
       "pinfl": "JShShIR",
       "type": "Turi",

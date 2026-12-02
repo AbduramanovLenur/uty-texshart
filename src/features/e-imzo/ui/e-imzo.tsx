@@ -5,7 +5,7 @@ import cn from 'classnames';
 
 import { IconDownArrow } from '@shared/assets';
 
-import { certificateOptions } from '../model/config/certificate-options';
+import { useCertificates } from '../model/query/queries';
 
 import CertificateCard from './certificate-card';
 import styles from './e-imzo.module.scss';
@@ -18,6 +18,13 @@ interface IProps {
 
 const EImzo: FC<IProps> = ({ className, value, onChange }) => {
   const { t } = useTranslation();
+  const { data: options = [], isFetching, isError, refetch } = useCertificates();
+
+  const handleOpenChange = (open: boolean) => {
+    if (open && isError) {
+      refetch();
+    }
+  };
 
   return (
     <Select
@@ -31,10 +38,17 @@ const EImzo: FC<IProps> = ({ className, value, onChange }) => {
       }}
       value={value}
       onChange={onChange}
-      options={certificateOptions}
+      options={options}
+      loading={isFetching}
+      onOpenChange={handleOpenChange}
       optionRender={(option) => <CertificateCard option={option.data} />}
       suffixIcon={<IconDownArrow />}
       placeholder={t('authentication.eImzo.chooseKey')}
+      notFoundContent={isError ? (
+        <div className={cn(styles['e-imzo__not-running'])}>
+          {t('authentication.eImzo.notRunning')}
+        </div>
+      ) : undefined}
       virtual={false}
       allowClear
     />
