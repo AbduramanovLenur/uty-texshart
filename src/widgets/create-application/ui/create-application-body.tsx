@@ -16,7 +16,7 @@ import type { IFormValues } from '../model/types/form';
 
 import { skipLeaveConfirmState } from '@features/leave-confirm-modal';
 import { open as openSignApplicationModal, SignApplicationModal } from '@features/sign-application-modal';
-import { EImzo } from '@features/e-imzo';
+import { EImzo, type IEImzoPkcs7Response } from '@features/e-imzo';
 import { routes } from '@shared/config';
 
 import styles from './create-application-body.module.scss';
@@ -66,8 +66,8 @@ const CreateApplicationBody: FC = () => {
     }
   };
 
-  const handleSelectCertificate = (value: string | undefined) => {
-    form.setFieldValue(FormFields.CERTIFICATE, value);
+  const handleSelectCertificate = (response: IEImzoPkcs7Response) => {
+    form.setFieldValue(FormFields.CERTIFICATE, response.pkcs7_64);
   };
 
   const handleCloseSignModal = () => {
