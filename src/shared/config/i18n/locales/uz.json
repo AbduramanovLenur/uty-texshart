@@ -63,6 +63,10 @@
     "eImzo": {
       "chooseKey": "E-IMZO kalitingizni tanlang",
       "notRunning": "E-IMZO ishga tushirilmagan. Iltimos, E-IMZO dasturini yoqing",
+      "loadKeyFailed": "Kalitni yuklab bo‘lmadi",
+      "signFailed": "Imzo yaratib bo‘lmadi",
+      "wrongPassword": "Parol noto‘g‘ri. Qaytadan kiriting",
+      "attemptsExceeded": "Parol bir necha marta noto‘g‘ri kiritildi. Kalitni qaytadan tanlang",
       "director": "Direktor",
       "pinfl": "JShShIR",
       "type": "Turi",

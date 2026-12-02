@@ -1,3 +1,5 @@
+import type { IEImzoCertificate } from './e-imzo';
+
 export type TCertificateType = 'legalEntity' | 'individual';
 
 export interface ICertificateOption {
@@ -9,4 +11,5 @@ export interface ICertificateOption {
   certificate?: string;
   validityPeriod: string;
   disabled?: boolean;
+  eImzoCertificate: IEImzoCertificate;
 }

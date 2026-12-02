@@ -12,7 +12,7 @@ interface IProps {
 const AuthPromoAnimation: FC<IProps> = ({ className }) => {
   const iframeRef = useRef<HTMLIFrameElement | null>(null);
 
-  const handleMouseMove = useCallback((e: MouseEvent<HTMLDivElement>) => {
+  const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
     const iframe = iframeRef.current;
     if (!iframe || !iframe.contentWindow) {
       return;
@@ -33,7 +33,7 @@ const AuthPromoAnimation: FC<IProps> = ({ className }) => {
       },
       '*',
     );
-  }, []);
+  };
 
   return (
     <div
@@ -45,7 +45,6 @@ const AuthPromoAnimation: FC<IProps> = ({ className }) => {
         src='/assets/auth-sketch/index.html'
         title='Tex-Shart 3D animation'
         className={styles['auth-promo-animation__frame']}
-        allowTransparency
       />
     </div>
   );

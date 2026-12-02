@@ -15,7 +15,7 @@ export const getCertificateOption = (certificate: IEImzoCertificate): ICertifica
   const validTo = parseAliasDate(alias[EImzoAliasKeys.VALID_TO] ?? '');
 
   return {
-    value: `${certificate.disk}${certificate.path}/${certificate.name}`,
+    value: `${certificate.disk}${certificate.path}/${certificate.name}/${certificate.alias}`,
     label: organization || fullName,
     director: isLegalEntity ? fullName : undefined,
     pinfl: alias[EImzoAliasKeys.PINFL] ?? '',
@@ -23,5 +23,6 @@ export const getCertificateOption = (certificate: IEImzoCertificate): ICertifica
     certificate: alias[EImzoAliasKeys.SERIAL_NUMBER]?.toUpperCase(),
     validityPeriod: formatDate(validTo),
     disabled: validTo.getTime() < Date.now(),
+    eImzoCertificate: certificate,
   };
 };
