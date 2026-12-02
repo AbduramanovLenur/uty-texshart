@@ -1,4 +1,4 @@
-import { useCallback, useRef, type FC, type MouseEvent } from 'react';
+import { useRef, type FC, type MouseEvent } from 'react';
 import cn from 'classnames';
 
 import styles from './auth-promo-animation.module.scss';

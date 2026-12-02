@@ -46,7 +46,7 @@ export interface IFormValues {
 
 ```ts
 // ПРАВИЛЬНО:
-import { useState, useCallback } from 'react';
+import { useState } from 'react';
 import type { FC, ReactNode } from 'react';
 import type { IFormValues } from '../model/types/form';
 
