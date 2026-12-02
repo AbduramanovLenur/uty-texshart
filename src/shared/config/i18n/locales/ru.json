@@ -171,8 +171,10 @@
   },
   "language": {
     "uz": "O‘zbekcha",
+    "uz-Cyrl": "Ўзбекча",
     "ru": "Русский",
     "uzShort": "O‘z",
+    "uz-CyrlShort": "Ўз",
     "ruShort": "Ру"
   },
   "leaveConfirmModal": {

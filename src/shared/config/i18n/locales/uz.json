@@ -167,8 +167,10 @@
   },
   "language": {
     "uz": "O‘zbekcha",
+    "uz-Cyrl": "Ўзбекча",
     "ru": "Русский",
     "uzShort": "O‘z",
+    "uz-CyrlShort": "Ўз",
     "ruShort": "Ру"
   },
   "leaveConfirmModal": {
@@ -180,8 +182,8 @@
     "title": "Ariza berishni e-imzo orqali tasdiqlang"
   },
   "logoutConfirm": {
-    "title": "Hisobdan chiqmoqchimisiz?",
-    "description": "Haqiqatan ham hisobdan chiqmoqchimisiz?",
+    "title": "Akkauntdan chiqmoqchimisiz?",
+    "description": "Haqiqatan ham akkauntdan chiqmoqchimisiz?",
     "confirm": "Chiqish",
     "cancel": "Bekor qilish"
   },

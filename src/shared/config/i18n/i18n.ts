@@ -2,6 +2,7 @@ import i18next from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 
+import uzCyrl from './locales/uz-cyrl.json';
 import ru from './locales/ru.json';
 import uz from './locales/uz.json';
 
@@ -20,10 +21,11 @@ export function initI18n(): typeof i18n {
     .init({
       resources: {
         uz: { translation: uz },
+        'uz-Cyrl': { translation: uzCyrl },
         ru: { translation: ru },
       },
       fallbackLng: 'uz',
-      supportedLngs: ['uz', 'ru'],
+      supportedLngs: ['uz', 'uz-Cyrl', 'ru'],
       debug: false,
       interpolation: {
         escapeValue: false,
