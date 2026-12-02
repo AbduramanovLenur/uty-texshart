@@ -301,7 +301,8 @@
     "startConstruction": "Qurilişni boşlangan deb belgilaş",
     "confirmConstructionCompletion": "Quriliş yakunlanişi tasdiqlaş",
     "uploadConstructionAct": "Qurilişni dalolatnomasini yuklaş",
-    "upload": "Yuklaş"
+    "upload": "Yuklaş",
+    "saveChanges": "Özgarişni saqlaş"
   },
   "headers": {
     "id": "ID",
@@ -598,6 +599,17 @@
       "pinflRequired": "JŞŞRni kiriting",
       "roleRequired": "Rolni tanlang",
       "regionalDepartmentRequired": "Hududiy bölimni tanlang"
+    }
+  },
+  "editInformationModal": {
+    "title": "Maʼlumotni tahrirlaş",
+    "fields": {
+      "phone": "Kontakt raqami",
+      "phonePlaceholder": "Kontakt raqamini kiriting"
+    },
+    "validation": {
+      "phoneRequired": "Kontakt raqamini kiriting",
+      "phoneInvalid": "Telefon raqamini töliq kiriting"
     }
   },
   "userStatuses": {

@@ -5,6 +5,7 @@ import { reducer as assignEmployeeModalReducer } from '@features/assign-employee
 import { reducer as confirmActModalReducer } from '@features/confirm-act-modal';
 import { reducer as createRoleModalReducer } from '@features/create-role-modal';
 import { reducer as createUserModalReducer } from '@features/create-user-modal';
+import { reducer as editInformationModalReducer } from '@features/edit-information-modal';
 import { reducer as forwardApplicationModalReducer } from '@features/forward-application-modal';
 import { reducer as mtuAndCompaniesModalReducer } from '@features/mtu-and-companies-modal';
 import { reducer as referenceDataModalReducer } from '@features/reference-data-modal';
@@ -27,6 +28,7 @@ const rootReducer = combineReducers({
   confirmActModalSlice: confirmActModalReducer,
   createRoleModalSlice: createRoleModalReducer,
   createUserModalSlice: createUserModalReducer,
+  editInformationModalSlice: editInformationModalReducer,
   forwardApplicationModalSlice: forwardApplicationModalReducer,
   mtuAndCompaniesModalSlice: mtuAndCompaniesModalReducer,
   referenceDataModalSlice: referenceDataModalReducer,

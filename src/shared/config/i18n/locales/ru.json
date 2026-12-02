@@ -308,7 +308,8 @@
     "startConstruction": "Отметить начало строительства",
     "confirmConstructionCompletion": "Подтвердить завершение строительства",
     "uploadConstructionAct": "Загрузить акт строительства",
-    "upload": "Загрузить"
+    "upload": "Загрузить",
+    "saveChanges": "Сохранить изменения"
   },
   "headers": {
     "id": "ID",
@@ -611,6 +612,17 @@
       "pinflRequired": "Введите ПИНФЛ",
       "roleRequired": "Выберите роль",
       "regionalDepartmentRequired": "Выберите региональный отдел"
+    }
+  },
+  "editInformationModal": {
+    "title": "Редактирование данных",
+    "fields": {
+      "phone": "Контактный номер",
+      "phonePlaceholder": "Введите контактный номер"
+    },
+    "validation": {
+      "phoneRequired": "Введите контактный номер",
+      "phoneInvalid": "Введите номер телефона полностью"
     }
   },
   "userStatuses": {
