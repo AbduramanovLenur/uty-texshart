@@ -1,7 +1,14 @@
-import uzUZ from 'antd/locale/uz_UZ';
-import ruRU from 'antd/locale/ru_RU';
+import 'dayjs/locale/ru';
+import 'dayjs/locale/uz';
+import 'dayjs/locale/uz-latn';
 
-export const antdLocales: Record<string, typeof uzUZ> = {
-  uz: uzUZ,
+import ruRU from 'antd/es/locale/ru_RU';
+
+import { uzCyrlLocale } from './antd-uz-cyrl-locale';
+import { uzLatnLocale } from './antd-uz-latn-locale';
+
+export const antdLocales: Record<string, typeof ruRU> = {
+  uz: uzLatnLocale,
+  'uz-Cyrl': uzCyrlLocale,
   ru: ruRU,
 };

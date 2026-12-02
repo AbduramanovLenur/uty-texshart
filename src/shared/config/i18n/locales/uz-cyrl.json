@@ -1,0 +1,746 @@
+{
+  "applicationInfo": {
+    "applicationNumber": "Ариза рақами",
+    "comment": "Изоҳ",
+    "communicationType": "Ўтказилиши режалаштирилаётган коммуникация тури",
+    "crossingMethod": "Ўтказиш усули",
+    "locationPhotos": "Коммуникация ўтказилиши режалаштирилаётган жой расми",
+    "projectGoal": "Лойиҳанинг мақсади",
+    "technicalParameters": "Муҳандислик-техник параметрлари"
+  },
+  "applicationsTimeline": {
+    "steps": {
+      "title": {
+        "submitted": "Ариза топширилди",
+        "paymentDone": "Тўлов қилинди",
+        "applicationAccepted": "Ариза қабул қилинди",
+        "forwardedToRegional": "Ҳудудий бўлимга йўналтирилди",
+        "actCreated": "Далолатнома шакллантирилди",
+        "actConfirmed": "Далолатнома тасдиқланди",
+        "technicalConditionsIssued": "Техник шарт берилди",
+        "projectDocumentsUploaded": "Лойиҳа ҳужжатлари юкланди",
+        "constructionPermitIssued": "Қурилишга рухсат берилди",
+        "constructionStarted": "Қурилиш бошланди",
+        "constructionCompleted": "Қурилиш якунланди",
+        "constructionActUploaded": "Қурилиш бўйича далолатнома юкланди",
+        "constructionCompletionConfirmed": "Қурилиш якунланиши тасдиқланди",
+        "completedSuccessfully": "Муваффақиятли якунланди"
+      },
+      "triggers": {
+        "downloadRejectionReason": "Рад этиш далолатномаси ({{size}})",
+        "downloadAct": "Далолатнома ({{size}})",
+        "downloadTechnicalSpecs": "Техник шарт ({{size}})",
+        "downloadProjectDocuments": "Лойиҳа ҳужжатлари ({{size}})",
+        "downloadConstructionAct": "Қурилиш якунида далолатномаси ({{size}})"
+      },
+      "rejects": {
+        "rejected": "Рад этилди"
+      }
+    },
+    "approvals": {
+      "regionalHead": "Ҳудудий бўлим бошлиғи",
+      "pch": "ПЧ",
+      "ech": "ЭЧ",
+      "shch": "ШЧ",
+      "applicant": "Аризачи"
+    },
+    "pending": "Кутилмоқда",
+    "formed": "Шакллантирди",
+    "confirmed": "Тасдиқлади",
+    "rejected": "Рад этилди"
+  },
+  "authentication": {
+    "authPanel": {
+      "welcome": "Хуш келибсиз",
+      "signInPrompt": "Ишни бошлаш учун тизимга киринг",
+      "or": "Ёки",
+      "copyright": "© 2026 Ўзбекистон темир йўллари Тех-Шарт"
+    },
+    "authPromo": {
+      "slogan": "Барча жараёнлар — бир жойда",
+      "name": "Ўзбекистон темир йўллари Тех-Шарт бошқарув тизими"
+    },
+    "eImzo": {
+      "chooseKey": "E-IMZO калитингизни танланг",
+      "notRunning": "E-IMZO ишга туширилмаган. Илтимос, E-IMZO дастурини ёқинг",
+      "loadKeyFailed": "Калитни юклаб бўлмади",
+      "signFailed": "Имзо яратиб бўлмади",
+      "wrongPassword": "Парол нотўғри. Қайтадан киритинг",
+      "attemptsExceeded": "Парол бир неча марта нотўғри киритилди. Калитни қайтадан танланг",
+      "director": "Директор",
+      "pinfl": "ЖШШИР",
+      "type": "Тури",
+      "legalEntity": "Юридик шахс",
+      "individual": "Жисмоний шахс",
+      "certificate": "Сертификат",
+      "validityPeriod": "Амал қилиш муддати",
+      "expired": "Муддати тугаган"
+    },
+    "myId": {
+      "signIn": "MyID орқали кириш"
+    },
+    "oneId": {
+      "signIn": "One ID орқали кириш"
+    },
+    "login": {
+      "login": "Логин",
+      "loginPlaceholder": "Логинни киритинг",
+      "password": "Парол",
+      "passwordPlaceholder": "Паролни киритинг",
+      "submit": "Кириш",
+      "loginRequired": "Логинни киритинг",
+      "passwordRequired": "Паролни киритинг"
+    }
+  },
+  "createApplication": {
+    "bottom": {
+      "cancel": "Бекор қилиш",
+      "continue": "Давом этиш",
+      "submit": "Аризани жўнатиш",
+      "back": "1-қадамга қайтиш"
+    },
+    "form": {
+      "comment": "Изоҳ",
+      "commentPlaceholder": "Ёзинг",
+      "communicationType": "Ўтказилиши режалаштирилаётган коммуникация тури",
+      "crossingMethod": "Темир йўлдан ўтказиш тури",
+      "locationPhotos": "Коммуникация режалаштирилаётган жой расми",
+      "parametersTitle": "Муҳандислик-техник параметрлари",
+      "projectGoal": "Коммуникацияни ўтқазиш мақсади",
+      "selectPlaceholder": "Танланг",
+      "validation": {
+        "communicationType": "Коммуникация турини танланг",
+        "crossingMethod": "Ўтказиш турини танланг",
+        "projectGoal": "Ўтказиш мақсадини танланг",
+        "locationPhotos": "Жой расмини юкланг",
+        "comment": "Изоҳ киритинг",
+        "coordinates": "Харитада жойни белгиланг"
+      }
+    },
+    "steps": {
+      "step1": {
+        "content": "Ариза маълумотларини тўлдиринг",
+        "title": "1-қадам"
+      },
+      "step2": {
+        "content": "Харитада белгиланг",
+        "title": "2-қадам"
+      }
+    },
+    "title": "Янги ариза яратиш",
+    "top": {
+      "saveDraft": "Қораламаларга қўшиш",
+      "title": "Ариза маълумотларини тўлдиринг"
+    }
+  },
+  "dashboard": {
+    "title": "Асосий саҳифа",
+    "applicationDetails": {
+      "title": "Ариза маълумотлари",
+      "process": "Жараён",
+      "details": "Батафсил"
+    },
+    "recentApplications": {
+      "create": "Янги ариза",
+      "title": "Охирги аризалар",
+      "viewAll": "Барча аризаларни кўриш"
+    },
+    "statistics": {
+      "draft": "Қоралама",
+      "accepted": "Қабул қилинди",
+      "forwarded": "Йўналтирилди",
+      "actCreated": "Далолатнома тузилди",
+      "technicalConditionsIssued": "Техник шарт берилди",
+      "inConstruction": "Қурилиш жараёнида",
+      "successful": "Муваффақиятли",
+      "rejected": "Рад қилинди"
+    }
+  },
+  "header": {
+    "searchPlaceholder": "Қидирув"
+  },
+  "imageUpload": {
+    "add": "Расм қўшиш",
+    "dropzoneSubtitle": "JPG, PNG форматлар қабул қилинади",
+    "dropzoneTitle": "Бу ерга босинг ёки расмларни шу ерга ташланг",
+    "remove": "Ўчириш"
+  },
+  "language": {
+    "uz": "Özbekça",
+    "uz-Cyrl": "Ўзбекча",
+    "ru": "Русский",
+    "uzShort": "Öz",
+    "uz-CyrlShort": "Ўз",
+    "ruShort": "Ру"
+  },
+  "leaveConfirmModal": {
+    "title": "Чиқмоқчимисиз?",
+    "description": "Аризада сиз тўлдирган маълумотларингиз ўчиб кетади",
+    "continue": "Ҳа, чиқиш"
+  },
+  "signApplicationModal": {
+    "title": "Ариза беришни E-IMZO орқали тасдиқланг"
+  },
+  "logoutConfirm": {
+    "title": "Аккаунтдан чиқмоқчимисиз?",
+    "description": "Ҳақиқатан ҳам аккаунтдан чиқмоқчимисиз?",
+    "confirm": "Чиқиш",
+    "cancel": "Бекор қилиш"
+  },
+  "notifications": {
+    "page": {
+      "title": "Билдиришномалар",
+      "markAllRead": "Барчасини ўқилган деб белгилаш"
+    },
+    "popover": {
+      "title": "Билдиришномалар",
+      "newCount_other": "{{count}} та янги билдиришнома",
+      "viewAll": "Барчасини кўриш"
+    }
+  },
+  "profile": {
+    "page": "Профил саҳифаси",
+    "company": "Профил",
+    "pinfl": "ЖШШР",
+    "director": "Раҳбар исм-шарифи",
+    "phone": "Контакт рақами",
+    "address": "Манзил",
+    "upload": "Юклаш",
+    "logout": "Чиқиш",
+    "tabs": {
+      "info": "Профил маълумотлари",
+      "sessionsHistory": "Сеанслар тарихи"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Асосий саҳифа",
+    "applications": "Аризалар",
+    "workflow": "Иш жараёни",
+    "technicalSpecs": "Техник шартлар",
+    "gisAndRegistry": "ГИС ва реестр",
+    "internalGis": "Ички ГИС",
+    "comm_registry": "Коммуникация реестри",
+    "administration": "Маъмурият",
+    "users": "Фойдаланувчилар",
+    "roles": "Роллар",
+    "references": "Маълумотномалар",
+    "regionsMtu": "Ҳудудлар ва МТУ",
+    "logs": "Тизим журнали",
+    "settings": "Созламалар",
+    "paymentHistory": "Тўловлар тарихи"
+  },
+  "application": {
+    "breadcrumbs": {
+      "applications": "Аризаларим",
+      "details": "Ариза ҳақида маълумот"
+    },
+    "tabs": {
+      "info": "Ариза ҳақида маълумот",
+      "map": "Харитада кўриш",
+      "applicantInfo": "Аризачи маълумотлари",
+      "documents": "Ҳужжатлар"
+    }
+  },
+  "applications": {
+    "title": "Аризаларим",
+    "create": "Янги ариза яратиш"
+  },
+  "statuses": {
+    "draft": "Қоралама",
+    "submitted": "Ариза топширилди",
+    "paymentDone": "Тўлов қилинди",
+    "accepted": "Ариза қабул қилинди",
+    "forwarded": "Йўналтирилди",
+    "actCreated": "Далолатнома тузилди",
+    "actConfirmed": "Далолатнома тасдиқланди",
+    "technicalConditionsIssued": "Техник-шарт берилди",
+    "projectDocumentsUploaded": "Лойиҳа ҳужжатлари юкланди",
+    "constructionPermitIssued": "Қурилишга рухсат берилди",
+    "constructionStarted": "Қурилиш бошланди",
+    "constructionCompleted": "Қурилиш якунланди",
+    "constructionActUploaded": "Қурилиш далолатнома юкланди",
+    "completed": "Ариза якунланди",
+    "rejected": "Рад этилди"
+  },
+  "placeholders": {
+    "applicationId": "Ариза ID рақамини киритинг",
+    "paymentId": "Тўлов ID рақамини киритинг",
+    "technicalSpecificationId": "Техник шарт ID рақамини киритинг",
+    "communicationRegisterId": "Коммуникация ID рақамини киритинг",
+    "applicant": "Аризачини киритинг",
+    "clear": "Тозалаш",
+    "search": "Қидириш",
+    "user": "Фойдаланувчини киритинг",
+    "pinfl": "ЖШШИРни киритинг",
+    "time": "Вақтни киритинг",
+    "ipAddress": "IP-манзилни киритинг"
+  },
+  "actions": {
+    "view": "Кўриш",
+    "close": "Ёпиш",
+    "download": "Юклаб олиш",
+    "downloadSize": "Юклаб олиш {{size}}",
+    "downloadFile": "Юклаш",
+    "confirm": "Тасдиқлаш",
+    "cancel": "Бекор қилиш",
+    "delete": "Ўчириш",
+    "more": "Батафсил",
+    "print": "Чоп этиш",
+    "share": "Улашиш",
+    "edit": "Ўзгартириш",
+    "editApplication": "Аризани ўзгартириш",
+    "import": "Импорт",
+    "reject": "Рад этиш",
+    "forwardToRegional": "Ҳудудий бўлимга йўналтириш",
+    "confirmAct": "Далолатномани тасдиқлаш",
+    "assignEmployee": "Ходим бириктириш",
+    "issueTechnicalSpecification": "Техник-шарт бериш",
+    "allowConstruction": "Қурилиш бошлашга рухсат бериш",
+    "uploadProjectFiles": "Лойиҳа ҳужжатлари юклаш",
+    "grantConstructionPermit": "Қурилишга рухсат бериш",
+    "startConstruction": "Қурилишни бошланган деб белгилаш",
+    "confirmConstructionCompletion": "Қурилиш якунланиши тасдиқлаш",
+    "uploadConstructionAct": "Қурилишни далолатномасини юклаш",
+    "upload": "Юклаш"
+  },
+  "headers": {
+    "id": "ID",
+    "number": "№",
+    "applicationId": "Ариза ID",
+    "paymentId": "Тўлов ID",
+    "invoice": "Инвойс рақами",
+    "date": "Сана",
+    "time": "Вақт",
+    "ipAddress": "IP-манзил",
+    "user": "Фойдаланувчи",
+    "network": "Муҳандислик тармоғи",
+    "mtu": "МТУ / км, пк",
+    "status": "Статус",
+    "dateUpdate": "Сана / янгиланиш",
+    "action": "Ҳаракат",
+    "technicalSpecificationId": "Техник шарт ID",
+    "applicant": "Аризачи",
+    "validUntil": "Амал қилиш",
+    "signedAt": "Имзоланган",
+    "role": "Роли",
+    "userMtu": "МТУ",
+    "pinfl": "ЖШШИР",
+    "lastLogin": "Охирги кириш",
+    "communicationTypes": "Коммуникация турлари",
+    "communicationType": "Коммуникация тури",
+    "crossingMethod": "Ўтказиш усули",
+    "crossingMethods": "Ўтказиш усуллари",
+    "technicalParameter": "Муҳандислик-техник параметр",
+    "mtuId": "МТУ ID",
+    "mtuName": "МТУ номи",
+    "companyId": "Ташкилот ID",
+    "companyType": "Ташкилот тури",
+    "companyName": "Ташкилот номи",
+    "organizationId": "Ташкилот ID",
+    "organizationType": "Ташкилот тури",
+    "organizationName": "Ташкилот номи",
+    "kmPk": "км/пк",
+    "details": "Батафсил"
+  },
+  "summary_other": "Жами {{count}} та ариза топилди",
+  "incomingApplications": {
+    "title": "Аризалар"
+  },
+  "paymentHistory": {
+    "title": "Тўловлар тарихи"
+  },
+  "userInfo": {
+    "title": "Аризачи маълумотлари",
+    "name": "Аризачи",
+    "inn": "ИНН",
+    "director": "Раҳбар исм-шарифи",
+    "phone": "Контакт рақами",
+    "address": "Манзил",
+    "idCard": "ID карта",
+    "license": "Тадбиркорлик лицензияси"
+  },
+  "userDocuments": {
+    "idCard": "ID карта",
+    "license": "Тадбиркорлик лицензияси"
+  },
+  "processModal": {
+    "title": "Жараён",
+    "viewDetails": "Батафсил кўриш"
+  },
+  "invoiceModal": {
+    "title": "Инвойс",
+    "backToMain": "Бош саҳифага қайтиш"
+  },
+  "technicalSpecifications": {
+    "title": "Техник шартлар",
+    "modal": {
+      "applicationNumber": "Ариза рақами",
+      "signedAt": "{{date}} да имзоланган",
+      "validUntil": "{{date}} гача амал қилади"
+    }
+  },
+  "users": {
+    "title": "Фойдаланувчилар",
+    "create": "Янги фойдаланувчи",
+    "breadcrumbs": {
+      "users": "Фойдаланувчилар",
+      "userDetails": "Фойдаланувчи маълумотлари"
+    },
+    "tabs": {
+      "info": "Фойдаланувчи маълумотлари"
+    },
+    "card": {
+      "title": "Асосий маълумотлар",
+      "pinfl": "ЖШШР",
+      "fullName": "Фойдаланувчи исми-шарифи",
+      "phone": "Телефон",
+      "regionalDepartment": "Ҳудудий бўлим",
+      "role": "Рол",
+      "position": "Лавозим",
+      "email": "Электрон почта",
+      "comment": "Изоҳ"
+    }
+  },
+  "logs": {
+    "title": "Тизим журнали",
+    "statuses": {
+      "view": "Кўриш",
+      "create": "Яратиш",
+      "modify": "Ўзгартириш"
+    }
+  },
+  "roles": {
+    "title": "Роллар",
+    "create": "Янги рол",
+    "systemRole": "Тизим роли",
+    "usersCount": "{{count}} фойдаланувчи",
+    "headers": {
+      "module": "Модул",
+      "permission": "Рухсатлар"
+    },
+    "actions": "Ҳаракатлар"
+  },
+  "communicationsRegister": {
+    "title": "Коммуникация реестри",
+    "create": "Янги қайд",
+    "noTechnicalSpecification": "Техшарт йўқ",
+    "today": "Бугун",
+    "currentWeek": "Жорий ҳафта",
+    "currentMonth": "Жорий ой",
+    "currentYear": "Жорий йил"
+  },
+  "referenceData": {
+    "title": "Маълумотномалар",
+    "create": "Янги маълумот",
+    "tabs": {
+      "communicationTypes": "Коммуникация турлари",
+      "crossingMethods": "Ўтказиш усуллари",
+      "technicalParameters": "Муҳандислик-техник параметрлар"
+    }
+  },
+  "mtuAndCompanies": {
+    "title": "МТУ ва ташкилотлар",
+    "create": "Янги маълумот қўшиш",
+    "tabs": {
+      "mtu": "МТУ",
+      "companies": "Ташкилотлар",
+      "privateBranches": "Хусусий шаҳобчалар"
+    }
+  },
+  "mtuAndCompaniesModal": {
+    "title": "Янги маълумот қўшиш",
+    "titleEdit": "Маълумотни таҳрирлаш",
+    "fields": {
+      "type": "Маълумот тури",
+      "companyType": "Ташкилот тури",
+      "name": "Номи",
+      "namePlaceholder": "Номини ёзинг",
+      "kmPk": "Км-пк",
+      "kmPkPlaceholder": "Номини ёзинг",
+      "mtuName": "МТУ"
+    },
+    "validation": {
+      "typeRequired": "Маълумот турини танланг",
+      "companyTypeRequired": "Ташкилот турини танланг",
+      "mtuRequired": "МТУни танланг"
+    }
+  },
+  "referenceDataModal": {
+    "title": "Янги маълумот қўшиш",
+    "titleEdit": "Маълумотни таҳрирлаш",
+    "fields": {
+      "referenceType": "Маълумот тури",
+      "communicationType": "Коммуникация турини танланг",
+      "crossingMethod": "Ўтказиш усулини танланг",
+      "name": "Номи",
+      "namePlaceholder": "Номини ёзинг",
+      "measurementUnit": "Ўлчов бирлиги",
+      "measurementUnitPlaceholder": "Ўлчов бирлиги",
+      "hasMultipleOptions": "Бир нечта вариантлар бор",
+      "optionPlaceholder": "Вариант {{index}}"
+    },
+    "validation": {
+      "referenceTypeRequired": "Маълумот турини танланг",
+      "communicationTypeRequired": "Коммуникация турини танланг",
+      "crossingMethodRequired": "Ўтказиш усулини танланг"
+    },
+    "actions": {
+      "addOption": "Қўшиш"
+    }
+  },
+  "forwardApplicationModal": {
+    "title": "Ҳудудий бўлимга йўналтириш",
+    "fields": {
+      "regionalDepartment": "Ҳудудий бўлим",
+      "selectPlaceholder": "Танланг"
+    },
+    "validation": {
+      "regionalDepartmentRequired": "Ҳудудий бўлимни танланг"
+    }
+  },
+  "rejectApplicationModal": {
+    "title": "Рад этиш",
+    "fields": {
+      "file": "Рад этиш далолатномаси"
+    },
+    "validation": {
+      "fileRequired": "Рад этиш далолатномасини юкланг"
+    }
+  },
+  "confirmActModal": {
+    "title": "Далолатномани тасдиқлаш",
+    "fields": {
+      "comment": "Изоҳ",
+      "commentPlaceholder": "Изоҳ ёзинг"
+    }
+  },
+  "assignEmployeeModal": {
+    "title": "Ходим бириктириш",
+    "fields": {
+      "employee": "Ходим",
+      "employeePlaceholder": "Танланг"
+    },
+    "validation": {
+      "employeeRequired": "Ходимни танланг"
+    }
+  },
+  "uploadTechnicalSpecificationModal": {
+    "title": "Техник-шартни юклаш",
+    "fields": {
+      "file": "Техник-шартни юкланг"
+    },
+    "validation": {
+      "fileRequired": "Техник-шартни юкланг"
+    }
+  },
+  "allowConstructionModal": {
+    "title": "Қурилиш бошлашга рухсат бериш",
+    "fields": {
+      "file": "Қурилиш сметасини юкланг"
+    },
+    "validation": {
+      "fileRequired": "Қурилиш сметасини юкланг"
+    }
+  },
+  "uploadProjectFilesModal": {
+    "title": "Лойиҳа ҳужжатлари юклаш",
+    "fields": {
+      "file": "Лойиҳа ҳужжатлари (ZIP файл кўринишда)"
+    },
+    "validation": {
+      "fileRequired": "Лойиҳа ҳужжатларини юкланг",
+      "onlyZip": "Фақат ZIP форматидаги файлни юклаш мумкин"
+    }
+  },
+  "uploadConstructionActModal": {
+    "title": "Қурилишни далолатномасини юклаш",
+    "fields": {
+      "file": "Қурилишни далолатномаси"
+    },
+    "validation": {
+      "fileRequired": "Қурилишни далолатномасини юкланг"
+    }
+  },
+  "createRoleModal": {
+    "title": "Янги рол қўшиш",
+    "fields": {
+      "name": "Номи",
+      "namePlaceholder": "Рол номини ёзинг",
+      "description": "Тавсиф",
+      "descriptionPlaceholder": "Рол тавсифини ёзинг"
+    },
+    "validation": {
+      "nameRequired": "Рол номини киритинг"
+    }
+  },
+  "createUserModal": {
+    "title": "Янги фойдаланувчи қўшиш",
+    "titleEdit": "Фойдаланувчини таҳрирлаш",
+    "fields": {
+      "pinfl": "ЖШШР",
+      "pinflPlaceholder": "Фойдаланувчи ЖШШРини ёзинг",
+      "fullName": "Фойдаланувчи исми-шарифи",
+      "fullNamePlaceholder": "Фойдаланувчи исми-шарифи",
+      "position": "Лавозим",
+      "positionPlaceholder": "Фойдаланувчи лавозими",
+      "role": "Рол",
+      "regionalDepartment": "Ҳудудий бўлим",
+      "selectPlaceholder": "Танланг",
+      "phone": "Телефон рақам",
+      "phonePlaceholder": "Телефон рақами",
+      "email": "Электрон почта",
+      "emailPlaceholder": "Электрон почтаси",
+      "telegramNotifications": "Telegram бот хабарномани ёқиш",
+      "comment": "Изоҳ",
+      "commentPlaceholder": "Изоҳ ёзинг"
+    },
+    "validation": {
+      "pinflRequired": "ЖШШРни киритинг",
+      "roleRequired": "Ролни танланг",
+      "regionalDepartmentRequired": "Ҳудудий бўлимни танланг"
+    }
+  },
+  "userStatuses": {
+    "active": "Фаол",
+    "inactive": "Нофаол"
+  },
+  "register": {
+    "illustration": "Иллюстрация",
+    "contacts": {
+      "title": "Хуш келибсиз,\n{{name}}",
+      "subtitle": "Давом этиш учун шартларга розилик\nбилдиринг ва телефон рақамингизни тасдиқланг",
+      "phoneLabel": "Телефон рақамингиз",
+      "phonePlaceholder": "00 000 00 00",
+      "emailLabel": "Электрон почта манзилингиз",
+      "emailPlaceholder": "Электрон почтангиз",
+      "termsLink": "Платформа шартларига",
+      "termsAgreement": "розилик билдираман"
+    },
+    "sms": {
+      "title": "Рақамингизни тасдиқланг",
+      "subtitle": "{{phone}} рақамига SMS код жўнатдик",
+      "codeLabel": "SMS код",
+      "codePlaceholder": "Кодни киритинг"
+    },
+    "success": {
+      "title": "Рақамингиз тасдиқланди",
+      "subtitle": "Асосий саҳифа очилмоқда...."
+    },
+    "actions": {
+      "back": "Орқага қайтиш",
+      "continue": "Давом этиш"
+    },
+    "termsModal": {
+      "title": "Платформа шартлари"
+    },
+    "validation": {
+      "phoneRequired": "Телефон рақамингизни киритинг",
+      "phoneInvalid": "Телефон рақамини тўлиқ киритинг",
+      "emailInvalid": "Электрон почта манзилини тўғри киритинг",
+      "agreed": "Платформа шартларига розилик билдиринг",
+      "smsRequired": "SMS кодни киритинг"
+    }
+  },
+  "map": {
+    "allRegions": "Барча ҳудудлар",
+    "railwayRegions": "Темир йўл ҳудудлари ({{count}})",
+    "regions": "Вилоят чегаралари ({{count}})",
+    "stationsAndStops": "Станция ва бекатлар",
+    "schema": "Схема",
+    "street": "Кўча",
+    "satellite": "Сунъий йўлдош",
+    "selectedPoint": "Белгиланган нуқта",
+    "locate": "Жойлаш",
+    "copied": "Координаталар нусхаланди",
+    "emptyPointTitle": "Нуқта белгиланмаган",
+    "emptyPointDescription": "Харитадан нуқтани танланг ёки координаталарни киритинг",
+    "coordinatesPlaceholder": "Масалан: 39.215561, 65.217753",
+    "trackName": "Йўл номи",
+    "gauge": "Из кенглиги",
+    "railwayRegion": "Темир йўл ҳудуди",
+    "regionAndDistrict": "Вилоят, туман/шаҳар",
+    "distanceFromClick": "Босилган жойдан",
+    "snappedToTrack": "изга ёпиштирилди",
+    "osmTrack": "OSM йўл",
+    "centerLine": "ўқи",
+    "invalidCoordinates": "Нотўғри координаталар формати"
+  },
+  "adminDashboard": {
+    "title": "Асосий саҳифа",
+    "periods": {
+      "today": "Бугун",
+      "currentWeek": "Жорий ҳафта",
+      "currentMonth": "Жорий ой",
+      "currentYear": "Жорий йил"
+    },
+    "filters": {
+      "allBranches": "Барча тармоқлар",
+      "allMtu": "Барча МТУ"
+    },
+    "statistics": {
+      "registeredLegalEntities": "Рўйхатдан ўтган юридик шахслар",
+      "totalApplications": "Жами аризалар",
+      "underReview": "Кўриб чиқилаётган аризалар",
+      "technicalSpecificationsIssued": "Техник шарт берилган",
+      "inConstruction": "Қурилиш жараёнида",
+      "registeredCommunications": "Реестрдаги коммуникациялар",
+      "rejected": "Рад этилган аризалар",
+      "deadlineIn3Days": "Муддати яқин аризалар (3 кун)",
+      "deadlineIn10Days": "Муддати яқин аризалар (10 кун)"
+    },
+    "regionsChart": {
+      "title": "Ҳудудлар бўйича аризалар",
+      "series": {
+        "inProgress": "Жараёнда",
+        "technicalSpecificationIssued": "Техник шарт берилган",
+        "rejected": "Рад этилган"
+      }
+    },
+    "regionsReport": {
+      "title": "Ҳудудлар кесимида қисқача ҳисобот",
+      "description": "Коммуникациялар йўналиш ўтган ҳар бир ҳудудда ҳисобланади.",
+      "open": "Батафсил",
+      "columns": {
+        "name": "Темир йўл ҳудуди",
+        "totalApplications": "Жами аризалар",
+        "underReview": "Кўриб чиқилмоқда",
+        "rejected": "Рад этилган",
+        "technicalSpecificationsIssued": "Техник шарт берилган",
+        "inConstruction": "Қурилишда",
+        "communications": "Коммуникациялар"
+      }
+    },
+    "communicationTypes": {
+      "title": "Коммуникация турлари",
+      "description": "Аризалар сони, тури бўйича",
+      "total": "Барчаси",
+      "totalCount": "{{count}} та",
+      "types": {
+        "electricCommunication": "Электр алоқа",
+        "fiberOptic": "Оптик толали алоқа",
+        "powerSupply": "Электр таъминоти",
+        "waterPipes": "Сув ва бошқа қувурлар",
+        "gasPipeline": "Газ қувури",
+        "other": "Бошқа"
+      }
+    },
+    "registryChart": {
+      "title": "Коммуникация реестри",
+      "description": "Архивдан реестрга қўшилган маълумотлар"
+    },
+    "months": {
+      "jan": "Ян",
+      "feb": "Фев",
+      "mar": "Мар",
+      "apr": "Апр",
+      "may": "Май",
+      "jun": "Июн",
+      "jul": "Июл",
+      "aug": "Авг",
+      "sep": "Сен",
+      "oct": "Окт",
+      "nov": "Ной",
+      "dec": "Дек"
+    }
+  }
+}
