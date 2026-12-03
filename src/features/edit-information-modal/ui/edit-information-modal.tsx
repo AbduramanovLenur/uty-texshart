@@ -83,6 +83,30 @@ const EditInformationModal: FC = () => {
             placeholder={t('editInformationModal.fields.phonePlaceholder')}
           />
         </Item>
+        <Item
+          label={t('editInformationModal.fields.email')}
+          name={FormFields.EMAIL}
+          rules={[
+            {
+              type: 'email',
+              message: t('editInformationModal.validation.emailInvalid'),
+            },
+          ]}
+        >
+          <Input
+            size='large'
+            placeholder={t('editInformationModal.fields.emailPlaceholder')}
+          />
+        </Item>
+        <Item
+          label={t('editInformationModal.fields.comment')}
+          name={FormFields.COMMENT}
+        >
+          <Input
+            size='large'
+            placeholder={t('editInformationModal.fields.commentPlaceholder')}
+          />
+        </Item>
       </Form>
     </Modal>
   );

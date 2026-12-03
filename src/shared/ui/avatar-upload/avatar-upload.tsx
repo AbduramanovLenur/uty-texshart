@@ -27,7 +27,7 @@ const AvatarUpload: FC<IProps> = ({
   value,
   defaultValue = null,
   onChange,
-  initials = 'NW',
+  initials,
   className,
 }) => {
   const { t } = useTranslation();
@@ -215,8 +215,8 @@ const AvatarUpload: FC<IProps> = ({
           <Image
             src={currentImage}
             preview={{
-              visible: isPreviewOpen,
-              onVisibleChange: setIsPreviewOpen,
+              open: isPreviewOpen,
+              onOpenChange: setIsPreviewOpen,
             }}
             height={84}
             width={84}

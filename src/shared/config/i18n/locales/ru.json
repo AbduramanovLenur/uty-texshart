@@ -618,11 +618,16 @@
     "title": "Редактирование данных",
     "fields": {
       "phone": "Контактный номер",
-      "phonePlaceholder": "Введите контактный номер"
+      "phonePlaceholder": "Введите контактный номер",
+      "email": "Email адрес",
+      "emailPlaceholder": "Введите email адрес",
+      "comment": "Комментарий",
+      "commentPlaceholder": "Напишите комментарий"
     },
     "validation": {
       "phoneRequired": "Введите контактный номер",
-      "phoneInvalid": "Введите номер телефона полностью"
+      "phoneInvalid": "Введите номер телефона полностью",
+      "emailInvalid": "Введите корректный email адрес"
     }
   },
   "userStatuses": {
