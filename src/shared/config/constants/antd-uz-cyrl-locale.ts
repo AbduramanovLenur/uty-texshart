@@ -1,6 +1,6 @@
-import type uzUZ from 'antd/es/locale/uz_UZ';
+import type ruRU from 'antd/es/locale/ru_RU';
 
-export const uzCyrlLocale: typeof uzUZ = {
+export const uzCyrlLocale: typeof ruRU = {
   locale: 'uz',
   Pagination: {
     items_per_page: '/ саҳ.',

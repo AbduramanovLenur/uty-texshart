@@ -605,11 +605,16 @@
     "title": "Maʼlumotni tahrirlaş",
     "fields": {
       "phone": "Kontakt raqami",
-      "phonePlaceholder": "Kontakt raqamini kiriting"
+      "phonePlaceholder": "Kontakt raqamini kiriting",
+      "email": "Elektron poçta manzili",
+      "emailPlaceholder": "Elektron poçta manzilini kiriting",
+      "comment": "Izoh",
+      "commentPlaceholder": "Izoh yozing"
     },
     "validation": {
       "phoneRequired": "Kontakt raqamini kiriting",
-      "phoneInvalid": "Telefon raqamini töliq kiriting"
+      "phoneInvalid": "Telefon raqamini töliq kiriting",
+      "emailInvalid": "Elektron poçta manzilini toğri kiriting"
     }
   },
   "userStatuses": {

@@ -3,7 +3,6 @@ import 'dayjs/locale/uz';
 import 'dayjs/locale/uz-latn';
 
 import ruRU from 'antd/es/locale/ru_RU';
-
 import { uzCyrlLocale } from './antd-uz-cyrl-locale';
 import { uzLatnLocale } from './antd-uz-latn-locale';
 

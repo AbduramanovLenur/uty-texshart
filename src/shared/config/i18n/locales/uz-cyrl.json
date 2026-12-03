@@ -605,11 +605,16 @@
     "title": "Маълумотни таҳрирлаш",
     "fields": {
       "phone": "Контакт рақами",
-      "phonePlaceholder": "Контакт рақамини киритинг"
+      "phonePlaceholder": "Контакт рақамини киритинг",
+      "email": "Электрон почта манзили",
+      "emailPlaceholder": "Электрон почта манзилини киритинг",
+      "comment": "Изоҳ",
+      "commentPlaceholder": "Изоҳ ёзинг"
     },
     "validation": {
       "phoneRequired": "Контакт рақамини киритинг",
-      "phoneInvalid": "Телефон рақамини тўлиқ киритинг"
+      "phoneInvalid": "Телефон рақамини тўлиқ киритинг",
+      "emailInvalid": "Электрон почта манзилини тўғри киритинг"
     }
   },
   "userStatuses": {
