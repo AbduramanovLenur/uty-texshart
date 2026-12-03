@@ -10,3 +10,7 @@ export { default as TableDateRangeFilter } from './table-date-range-filter/table
 export { default as TableTimeFilter } from './table-time-filter/table-time-filter';
 export { default as ImageUpload } from './image-upload/image-upload';
 export { default as AvatarUpload } from './avatar-upload/avatar-upload';
+export { default as UploadDropzone } from './upload-dropzone/upload-dropzone';
+export { default as FileUpload } from './file-upload/file-upload';
+export { default as FormSteps } from './form-steps/form-steps';
+export { default as FormStepsActions } from './form-steps-actions/form-steps-actions';

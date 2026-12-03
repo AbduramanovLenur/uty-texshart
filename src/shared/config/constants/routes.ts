@@ -12,6 +12,7 @@ export const routes = {
   TECHNICAL_SPECIFICATIONS: '/technical-specifications',
   INTERNAL_GIS: '/internal-gis',
   COMMUNICATIONS_REGISTER: '/communications-register',
+  CREATE_COMMUNICATION_REGISTER: () => `${routes.COMMUNICATIONS_REGISTER}/create`,
   USERS: '/users',
   SINGLE_USER: (id: string) => `${routes.USERS}/${id}`,
   ROLES: '/roles',

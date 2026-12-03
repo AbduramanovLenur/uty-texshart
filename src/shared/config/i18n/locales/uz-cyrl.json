@@ -94,8 +94,6 @@
   },
   "createApplication": {
     "bottom": {
-      "cancel": "Бекор қилиш",
-      "continue": "Давом этиш",
       "submit": "Аризани жўнатиш",
       "back": "1-қадамга қайтиш"
     },
@@ -113,8 +111,7 @@
         "crossingMethod": "Ўтказиш турини танланг",
         "projectGoal": "Ўтказиш мақсадини танланг",
         "locationPhotos": "Жой расмини юкланг",
-        "comment": "Изоҳ киритинг",
-        "coordinates": "Харитада жойни белгиланг"
+        "comment": "Изоҳ киритинг"
       }
     },
     "steps": {
@@ -164,6 +161,11 @@
     "dropzoneSubtitle": "JPG, PNG форматлар қабул қилинади",
     "dropzoneTitle": "Бу ерга босинг ёки расмларни шу ерга ташланг",
     "remove": "Ўчириш"
+  },
+  "fileUpload": {
+    "dropzoneTitle": "Бу ерга босинг ёки файлни шу ерга ташланг",
+    "dropzoneSubtitle": "DOC, PDF форматлар қабул қилинади",
+    "add": "Файл қўшиш"
   },
   "language": {
     "uz": "Özbekça",
@@ -302,7 +304,9 @@
     "confirmConstructionCompletion": "Қурилиш якунланиши тасдиқлаш",
     "uploadConstructionAct": "Қурилишни далолатномасини юклаш",
     "upload": "Юклаш",
-    "saveChanges": "Ўзгаришни сақлаш"
+    "saveChanges": "Ўзгаришни сақлаш",
+    "continue": "Давом этиш",
+    "back": "Орқага қайтиш"
   },
   "headers": {
     "id": "ID",
@@ -429,6 +433,37 @@
     "currentWeek": "Жорий ҳафта",
     "currentMonth": "Жорий ой",
     "currentYear": "Жорий йил"
+  },
+  "createCommunicationRegister": {
+    "title": "Янги қайд қўшиш",
+    "steps": {
+      "step1": {
+        "title": "1-қадам",
+        "content": "Қайд маълумотларини тўлдиринг"
+      },
+      "step2": {
+        "title": "2-қадам",
+        "content": "Харитада белгиланг"
+      }
+    },
+    "form": {
+      "applicant": "Аризачи",
+      "applicantPlaceholder": "Ташкилот номини ёзинг",
+      "communicationType": "Коммуникация тури",
+      "crossingMethod": "Темир йўлдан ўтказиш тури",
+      "projectGoal": "Коммуникацияни ўтказиш мақсади",
+      "comment": "Изоҳ",
+      "commentPlaceholder": "Ёзинг",
+      "technicalSpecification": "Техник шартнома",
+      "locationPhotos": "Коммуникация режалаштирилаётган жой расми",
+      "selectPlaceholder": "Танланг",
+      "validation": {
+        "applicant": "Аризачини киритинг",
+        "communicationType": "Коммуникация турини танланг",
+        "crossingMethod": "Ўтказиш турини танланг",
+        "projectGoal": "Ўтказиш мақсадини танланг"
+      }
+    }
   },
   "referenceData": {
     "title": "Маълумотномалар",
@@ -680,7 +715,8 @@
     "snappedToTrack": "изга ёпиштирилди",
     "osmTrack": "OSM йўл",
     "centerLine": "ўқи",
-    "invalidCoordinates": "Нотўғри координаталар формати"
+    "invalidCoordinates": "Нотўғри координаталар формати",
+    "coordinatesRequired": "Харитада жойни белгиланг"
   },
   "adminDashboard": {
     "title": "Асосий саҳифа",

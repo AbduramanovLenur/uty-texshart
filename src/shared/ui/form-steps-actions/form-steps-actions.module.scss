@@ -1,13 +1,11 @@
-.create-application-bottom {
+.form-steps-actions {
   display: flex;
   align-items: center;
   gap: var(--ant-margin-xs);
   flex-shrink: 0;
   margin-top: auto;
   padding-top: var(--ant-margin);
-
-  &__button-secondary,
-  &__button-primary {
+  &__button {
     font-size: var(--ant-font-size-lg);
     font-weight: 500;
     line-height: 1.5;

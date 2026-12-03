@@ -94,8 +94,6 @@
   },
   "createApplication": {
     "bottom": {
-      "cancel": "Bekor qiliş",
-      "continue": "Davom etiş",
       "submit": "Arizani jönatiş",
       "back": "1-qadamga qaytiş"
     },
@@ -113,8 +111,7 @@
         "crossingMethod": "Ötkaziş turini tanlang",
         "projectGoal": "Ötkaziş maqsadini tanlang",
         "locationPhotos": "Joy rasmini yuklang",
-        "comment": "Izoh kiriting",
-        "coordinates": "Xaritada joyni belgilang"
+        "comment": "Izoh kiriting"
       }
     },
     "steps": {
@@ -164,6 +161,11 @@
     "dropzoneSubtitle": "JPG, PNG formatlar qabul qilinadi",
     "dropzoneTitle": "Bu yerga bosing yoki rasmlarni şu yerga taşlang",
     "remove": "Öçiriş"
+  },
+  "fileUpload": {
+    "dropzoneTitle": "Bu yerga bosing yoki faylni şu yerga taşlang",
+    "dropzoneSubtitle": "DOC, PDF formatlar qabul qilinadi",
+    "add": "Fayl qöşiş"
   },
   "language": {
     "uz": "Özbekça",
@@ -302,7 +304,9 @@
     "confirmConstructionCompletion": "Quriliş yakunlanişi tasdiqlaş",
     "uploadConstructionAct": "Qurilişni dalolatnomasini yuklaş",
     "upload": "Yuklaş",
-    "saveChanges": "Özgarişni saqlaş"
+    "saveChanges": "Özgarişni saqlaş",
+    "continue": "Davom etiş",
+    "back": "Orqaga qaytiş"
   },
   "headers": {
     "id": "ID",
@@ -429,6 +433,37 @@
     "currentWeek": "Joriy hafta",
     "currentMonth": "Joriy oy",
     "currentYear": "Joriy yil"
+  },
+  "createCommunicationRegister": {
+    "title": "Yangi qayd qöşiş",
+    "steps": {
+      "step1": {
+        "title": "1-qadam",
+        "content": "Qayd maʼlumotlarini töldiring"
+      },
+      "step2": {
+        "title": "2-qadam",
+        "content": "Xaritada belgilang"
+      }
+    },
+    "form": {
+      "applicant": "Arizaçi",
+      "applicantPlaceholder": "Taşkilot nomini yozing",
+      "communicationType": "Kommunikatsiya turi",
+      "crossingMethod": "Temir yöldan ötkaziş turi",
+      "projectGoal": "Kommunikatsiyani ötkaziş maqsadi",
+      "comment": "Izoh",
+      "commentPlaceholder": "Yozing",
+      "technicalSpecification": "Texnik şartnoma",
+      "locationPhotos": "Kommunikatsiya rejalaştirilayotgan joy rasmi",
+      "selectPlaceholder": "Tanlang",
+      "validation": {
+        "applicant": "Arizaçini kiriting",
+        "communicationType": "Kommunikatsiya turini tanlang",
+        "crossingMethod": "Ötkaziş turini tanlang",
+        "projectGoal": "Ötkaziş maqsadini tanlang"
+      }
+    }
   },
   "referenceData": {
     "title": "Maʼlumotnomalar",
@@ -680,7 +715,8 @@
     "snappedToTrack": "izga yopiştirildi",
     "osmTrack": "OSM yöl",
     "centerLine": "öqi",
-    "invalidCoordinates": "Notöğri koordinatalar formati"
+    "invalidCoordinates": "Notöğri koordinatalar formati",
+    "coordinatesRequired": "Xaritada joyni belgilang"
   },
   "adminDashboard": {
     "title": "Asosiy sahifa",

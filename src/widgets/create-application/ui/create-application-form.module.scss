@@ -1,7 +1,7 @@
 .create-application-form {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 48px;
+  gap: var(--ant-margin-xxl);
   &__left,
   &__right {
     display: flex;
@@ -26,7 +26,7 @@
     }
 
     &:global(.ant-form-item-has-error) {
-      [class*='image-upload__dropzone'] {
+      [class*='upload-dropzone__area'] {
         border-color: var(--ant-color-error);
       }
     }

@@ -10,7 +10,7 @@ export interface IFormValues {
   [FormFields.CABLE_BRAND]?: string;
   [FormFields.WORK_METHOD]?: string;
   [FormFields.PROJECT_GOAL]?: string;
-  [FormFields.LOCATION_PHOTOS]?: string[];
+  [FormFields.LOCATION_PHOTOS]?: File[];
   [FormFields.COMMENT]?: string;
   [FormFields.COORDINATES]?: {
       lat: number;

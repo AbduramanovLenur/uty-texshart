@@ -54,3 +54,4 @@ export { default as IconPassport } from './icons/icon-passport';
 export { default as IconLoading } from './icons/icon-loading';
 export { default as IconFileDocument } from './icons/icon-file-document';
 export { default as IconCalendarClock } from './icons/icon-calendar-clock';
+export { default as IconFilePlusAlt } from './icons/icon-file-plus-alt';

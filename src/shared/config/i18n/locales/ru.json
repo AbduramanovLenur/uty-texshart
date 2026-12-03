@@ -98,8 +98,6 @@
   },
   "createApplication": {
     "bottom": {
-      "cancel": "Отмена",
-      "continue": "Продолжить",
       "submit": "Отправить заявку",
       "back": "Вернуться к шагу 1"
     },
@@ -117,8 +115,7 @@
         "crossingMethod": "Выберите способ пересечения",
         "projectGoal": "Выберите цель прокладки",
         "locationPhotos": "Загрузите фото",
-        "comment": "Введите примечание",
-        "coordinates": "Укажите точку на карте"
+        "comment": "Введите примечание"
       }
     },
     "steps": {
@@ -168,6 +165,11 @@
     "dropzoneSubtitle": "Поддерживаются форматы JPG, PNG",
     "dropzoneTitle": "Нажмите сюда или перетащите изображения сюда",
     "remove": "Удалить"
+  },
+  "fileUpload": {
+    "dropzoneTitle": "Нажмите сюда или перетащите файл сюда",
+    "dropzoneSubtitle": "Поддерживаются форматы DOC, PDF",
+    "add": "Добавить файл"
   },
   "language": {
     "uz": "Özbekça",
@@ -309,7 +311,9 @@
     "confirmConstructionCompletion": "Подтвердить завершение строительства",
     "uploadConstructionAct": "Загрузить акт строительства",
     "upload": "Загрузить",
-    "saveChanges": "Сохранить изменения"
+    "saveChanges": "Сохранить изменения",
+    "continue": "Продолжить",
+    "back": "Назад"
   },
   "headers": {
     "id": "ID",
@@ -442,6 +446,37 @@
     "currentWeek": "Текущая неделя",
     "currentMonth": "Текущий месяц",
     "currentYear": "Текущий год"
+  },
+  "createCommunicationRegister": {
+    "title": "Новая запись",
+    "steps": {
+      "step1": {
+        "title": "Шаг 1",
+        "content": "Заполните данные записи"
+      },
+      "step2": {
+        "title": "Шаг 2",
+        "content": "Укажите на карте"
+      }
+    },
+    "form": {
+      "applicant": "Заявитель",
+      "applicantPlaceholder": "Введите название организации",
+      "communicationType": "Тип коммуникации",
+      "crossingMethod": "Способ пересечения железной дороги",
+      "projectGoal": "Цель прокладки коммуникации",
+      "comment": "Примечание",
+      "commentPlaceholder": "Напишите",
+      "technicalSpecification": "Технический договор",
+      "locationPhotos": "Фотография планируемого места прокладки коммуникаций",
+      "selectPlaceholder": "Выберите",
+      "validation": {
+        "applicant": "Введите заявителя",
+        "communicationType": "Выберите тип коммуникации",
+        "crossingMethod": "Выберите способ пересечения",
+        "projectGoal": "Выберите цель прокладки"
+      }
+    }
   },
   "referenceData": {
     "title": "Справочники",
@@ -693,7 +728,8 @@
     "snappedToTrack": "привязано к пути",
     "osmTrack": "Путь OSM",
     "centerLine": "ось",
-    "invalidCoordinates": "Неверный формат координат"
+    "invalidCoordinates": "Неверный формат координат",
+    "coordinatesRequired": "Укажите точку на карте"
   },
   "adminDashboard": {
     "title": "Главная",
