@@ -23,6 +23,7 @@ import {
 
 import RequireGuest from './guards/require-guest';
 import RequireAuth from './guards/require-auth';
+import HomeRedirect from './guards/home-redirect';
 import { DefaultLayout } from '../layouts/default-layout';
 import { RootLayout } from '../layouts/root-layout';
 
@@ -57,6 +58,10 @@ const router = createBrowserRouter([
     errorElement: <ErrorBoundary><span /></ErrorBoundary>,
     hydrateFallbackElement: routeFallback,
     children: [
+      {
+        path: routes.HOME,
+        element: <HomeRedirect />,
+      },
       {
         element: <DefaultLayout />,
         children: [
