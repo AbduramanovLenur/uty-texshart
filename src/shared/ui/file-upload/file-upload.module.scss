@@ -1,0 +1,17 @@
+.file-upload {
+  background-color: var(--ant-color-fill-quaternary);
+  border-radius: var(--ant-border-radius-lg);
+  padding: var(--ant-padding);
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ant-margin-xs);
+  }
+  &__add {
+    width: 100%;
+    font-size: var(--ant-font-size-lg);
+    font-weight: 500;
+    line-height: 1.5;
+    border-radius: var(--ant-border-radius-lg);
+  }
+}

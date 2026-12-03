@@ -8,3 +8,5 @@ export { printFile } from './print-file';
 export { formatFileSize } from './format-file-size';
 export { copyToClipboard } from './copy-to-clipboard';
 export { formatNumber } from './format-number';
+export { getPreviewFile } from './get-preview-file';
+export { isAcceptedFile } from './is-accepted-file';

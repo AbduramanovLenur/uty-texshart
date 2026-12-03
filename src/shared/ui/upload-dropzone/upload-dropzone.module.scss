@@ -1,0 +1,53 @@
+.upload-dropzone {
+  &__area {
+    background-color: var(--ant-color-bg-container);
+    border-radius: var(--ant-border-radius-lg);
+    padding: var(--ant-padding-lg) var(--ant-padding);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-bottom: var(--ant-margin);
+    transition: background-color 0.2s, border-color 0.2s;
+    border: 1px solid transparent;
+    &--dragging {
+      border-color: var(--ant-blue);
+      background-color: #fafafa;
+    }
+    &:hover {
+      background-color: #fafafa;
+    }
+  }
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2px;
+  }
+  &__title {
+    font-size: var(--ant-font-size);
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--dark-88);
+    margin-bottom: 2px;
+    text-align: center;
+  }
+  &__subtitle {
+    font-size: var(--ant-font-size-sm);
+    color: var(--dark-65);
+    line-height: 1.6;
+    text-align: center;
+  }
+  &__button {
+    width: 100%;
+    font-size: var(--ant-font-size-lg);
+    font-weight: 500;
+    line-height: 1.5;
+    border-radius: var(--ant-border-radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ant-margin-xs);
+  }
+}

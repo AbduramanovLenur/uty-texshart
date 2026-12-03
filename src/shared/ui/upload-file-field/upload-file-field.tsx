@@ -6,7 +6,7 @@ import cn from 'classnames';
 
 import type { IPreviewFile } from '@shared/types';
 import { IconUploadOutlined } from '@shared/assets';
-import { formatFileSize } from '@shared/utils';
+import { getPreviewFile } from '@shared/utils';
 import PreviewFile from '../preview-file/preview-file';
 
 import styles from './upload-file-field.module.scss';
@@ -29,14 +29,7 @@ export const UploadFileField: FC<IProps> = ({
 }) => {
   const { t } = useTranslation();
 
-  const previewFile: IPreviewFile | null = value
-    ? {
-        name: value.name.substring(0, value.name.lastIndexOf('.')) || value.name,
-        size: formatFileSize(value.size),
-        extensionFile: value.name.split('.').pop()?.toUpperCase() ?? 'FILE',
-        url: '',
-      }
-    : null;
+  const previewFile: IPreviewFile | null = value ? getPreviewFile(value) : null;
 
   const handleRemoveFile = () => {
     onChange?.(null);

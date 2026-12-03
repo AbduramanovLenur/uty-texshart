@@ -12,6 +12,7 @@ import {
   PaymentHistoryPage,
   TechnicalSpecificationsPage,
   CommunicationsRegisterPage,
+  CreateCommunicationRegisterPage,
   ProfilePage,
   UsersPage,
   UserPage,
@@ -105,6 +106,10 @@ const router = createBrowserRouter([
           {
             path: routes.COMMUNICATIONS_REGISTER,
             element: <CommunicationsRegisterPage />,
+          },
+          {
+            path: routes.CREATE_COMMUNICATION_REGISTER(),
+            element: <CreateCommunicationRegisterPage />,
           },
           {
             path: routes.USERS,

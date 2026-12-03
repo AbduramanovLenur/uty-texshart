@@ -19,7 +19,7 @@ const StationsLayer: FC<IProps> = ({
   <>
     {stations.map(station => (
       <StationMarker
-        key={station.props.esr}
+        key={`${station.lat}-${station.lng}`}
         position={[station.lat, station.lng]}
         onSelectPoint={onSelectPoint}
         readOnly={readOnly}

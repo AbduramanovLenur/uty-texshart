@@ -2,6 +2,7 @@ import type { FC } from 'react';
 import cn from 'classnames';
 import { Button, Checkbox, Select, type CheckboxProps } from 'antd';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom';
 
 import { FilterKeys } from '../model/constants/filter-keys';
 import { Periods } from '../model/constants/periods';
@@ -11,6 +12,7 @@ import type { TPeriod } from '../model/types/period';
 
 import { IconDownArrow, IconDownload, IconFromBracket, IconPlus } from '@shared/assets';
 import type { THandleFilterChange, TTableFilterState } from '@shared/types';
+import { routes } from '@shared/config';
 
 import styles from './communications-register-controls.module.scss';
 
@@ -26,6 +28,7 @@ const CommunicationsRegisterControls: FC<IProps> = ({
   className,
 }) => {
   const { t } = useTranslation();
+  const navigate = useNavigate();
   const periodOptions = getPeriodOptions(t);
 
   const isNoTechSpec = Boolean(filters[FilterKeys.NO_TECHNICAL_SPECIFICATION]?.[0]);
@@ -40,6 +43,10 @@ const CommunicationsRegisterControls: FC<IProps> = ({
 
   const handlePeriodChange = (value: TPeriod) => {
     onFilterChange(FilterKeys.PERIOD, [value]);
+  };
+
+  const handleCreate = () => {
+    navigate(routes.CREATE_COMMUNICATION_REGISTER());
   };
 
   return (
@@ -76,6 +83,7 @@ const CommunicationsRegisterControls: FC<IProps> = ({
         className={cn(styles['communications-register-controls__create'], 'create-btn')}
         type='primary'
         icon={<IconPlus />}
+        onClick={handleCreate}
       >
         {t('communicationsRegister.create')}
       </Button>
