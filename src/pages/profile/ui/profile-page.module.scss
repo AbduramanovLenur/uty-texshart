@@ -1,0 +1,21 @@
+.profile-page {
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    padding: var(--ant-padding-lg);
+  }
+  &__title {
+    &:global(.ant-typography) {
+      margin-bottom: var(--ant-margin);
+      color: var(--dark-88);
+      line-height: 1.3;
+    }
+  }
+  &__tabs {
+    :global(.tabs__header) {
+      max-width: 450px;
+    }
+  }
+}

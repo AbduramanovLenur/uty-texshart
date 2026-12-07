@@ -1,21 +1,52 @@
 import type { FC } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Typography, Button } from 'antd';
+import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom';
+import cn from 'classnames';
 
-import { Applications } from '@widgets/applications';
-import { IncomingApplications } from '@widgets/incoming-applications';
+import { ApplicationsTable } from '@widgets/applications-table';
+import { IconDownload, IconPlus } from '@shared/assets';
+import { routes } from '@shared/config';
+
+import styles from './applications-page.module.scss';
+
+const { Title } = Typography;
 
 const ApplicationsPage: FC = () => {
-  const [searchParams] = useSearchParams();
-  const role = searchParams.get('role');
-  const isAdmin =
-    role?.toLowerCase() === 'admin' ||
-    (searchParams.has('admin') && searchParams.get('admin') !== 'false');
+  const navigate = useNavigate();
+  const { t } = useTranslation();
 
-  if (isAdmin) {
-    return <IncomingApplications />;
-  }
+  const handleCreateApplication = () => {
+    navigate(routes.CREATE_APPLICATION());
+  };
 
-  return <Applications />;
+  return (
+    <section className={cn('section')}>
+      <div className={cn('section-inner')}>
+        <div className={cn(styles['applications-page__top'])}>
+          <Title className={cn(styles['applications-page__title'])} level={3}>
+            {t('applications.title')}
+          </Title>
+          <Button
+            className={cn(styles['applications-page__download'])}
+            type='default'
+            icon={<IconDownload />}
+          >
+            {t('actions.download')}
+          </Button>
+          <Button
+            className={cn('create-btn')}
+            type='primary'
+            icon={<IconPlus />}
+            onClick={handleCreateApplication}
+          >
+            {t('applications.create')}
+          </Button>
+        </div>
+        <ApplicationsTable />
+      </div>
+    </section>
+  );
 };
 
 export default ApplicationsPage;

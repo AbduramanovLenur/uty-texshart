@@ -4,8 +4,11 @@ export const AuthPage = lazyPage(() => import('@pages/auth').then((module) => ({
 export const LoginPage = lazyPage(() => import('@pages/login').then((module) => ({ default: module.LoginPage })));
 export const RegisterPage = lazyPage(() => import('@pages/register').then((module) => ({ default: module.RegisterPage })));
 export const DashboardPage = lazyPage(() => import('@pages/dashboard').then((module) => ({ default: module.DashboardPage })));
+export const AdminDashboardPage = lazyPage(() => import('@pages/admin-dashboard').then((module) => ({ default: module.AdminDashboardPage })));
 export const ApplicationsPage = lazyPage(() => import('@pages/applications').then((module) => ({ default: module.ApplicationsPage })));
+export const IncomingApplicationsPage = lazyPage(() => import('@pages/incoming-applications').then((module) => ({ default: module.IncomingApplicationsPage })));
 export const ApplicationPage = lazyPage(() => import('@pages/application').then((module) => ({ default: module.ApplicationPage })));
+export const IncomingApplicationPage = lazyPage(() => import('@pages/incoming-application').then((module) => ({ default: module.IncomingApplicationPage })));
 export const CreateApplicationPage = lazyPage(() => import('@pages/create-application').then((module) => ({ default: module.CreateApplicationPage })));
 export const NotificationsPage = lazyPage(() => import('@pages/notifications').then((module) => ({ default: module.NotificationsPage })));
 export const PaymentHistoryPage = lazyPage(() => import('@pages/payment-history').then((module) => ({ default: module.PaymentHistoryPage })));

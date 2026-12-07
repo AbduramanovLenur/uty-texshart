@@ -1,0 +1,64 @@
+.create-application-page {
+  &__header {
+    margin-bottom: var(--ant-margin);
+  }
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    padding: var(--ant-padding-lg);
+    background-color: var(--ant-color-fill-quaternary);
+    flex: 1;
+    min-height: 0;
+    border-radius: var(--ant-border-radius-lg);
+  }
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    margin-bottom: var(--ant-margin-lg);
+  }
+  &__label {
+    &:global(.ant-typography) {
+      margin-bottom: 0;
+    }
+  }
+  &__draft {
+    font-size: var(--ant-font-size-lg);
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--dark-88);
+    border-radius: var(--ant-border-radius-lg);
+  }
+  &__form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  &__step {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    height: 100%;
+    width: 100%;
+
+    &[hidden] {
+      display: none !important;
+    }
+  }
+}

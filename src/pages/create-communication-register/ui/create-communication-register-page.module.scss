@@ -1,0 +1,46 @@
+.create-communication-register-page {
+  &__header {
+    margin-bottom: var(--ant-margin);
+  }
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    padding: var(--ant-padding-lg);
+    background-color: var(--ant-color-fill-quaternary);
+    border-radius: var(--ant-border-radius-lg);
+  }
+  &__title {
+    &:global(.ant-typography) {
+      margin-bottom: var(--ant-margin);
+    }
+  }
+  &__form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  &__step {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    &[hidden] {
+      display: none !important;
+    }
+  }
+}

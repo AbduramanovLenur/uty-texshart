@@ -10,3 +10,5 @@ export { copyToClipboard } from './copy-to-clipboard';
 export { formatNumber } from './format-number';
 export { getPreviewFile } from './get-preview-file';
 export { isAcceptedFile } from './is-accepted-file';
+export { getAxis } from './get-axis';
+export { getPercent } from './get-percent';
