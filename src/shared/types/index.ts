@@ -16,3 +16,5 @@ export type { TStatus } from './status';
 export type { IStatusTagConfig } from './status-tag';
 export type { IPreviewFile } from './preview-file';
 export type { IOption } from './option';
+export type { IAxis } from './axis';
+export type { TPeriod } from './period';

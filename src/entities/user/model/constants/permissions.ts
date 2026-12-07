@@ -1,37 +1,39 @@
+import { Modules } from './modules';
+
 export const Permissions = {
-  ROLE_VIEW: 'role.view',
-  ROLE_MANAGE: 'role.manage',
+  ROLE_VIEW: `${Modules.ROLE}.view`,
+  ROLE_MANAGE: `${Modules.ROLE}.manage`,
 
-  USER_VIEW: 'user.view',
-  USER_MANAGE: 'user.manage',
+  USER_VIEW: `${Modules.USER}.view`,
+  USER_MANAGE: `${Modules.USER}.manage`,
 
-  DEPARTMENT_VIEW: 'department.view',
-  DEPARTMENT_MANAGE: 'department.manage',
+  DEPARTMENT_VIEW: `${Modules.DEPARTMENT}.view`,
+  DEPARTMENT_MANAGE: `${Modules.DEPARTMENT}.manage`,
 
-  AUDIT_VIEW: 'audit.view',
+  AUDIT_VIEW: `${Modules.AUDIT}.view`,
 
-  REFDATA_MANAGE: 'refdata.manage',
+  REFDATA_MANAGE: `${Modules.REFDATA}.manage`,
 
-  APPLICATION_SUBMIT: 'application.submit',
-  APPLICATION_VIEW_OWN: 'application.view_own',
-  APPLICATION_VIEW: 'application.view',
-  APPLICATION_ACCEPT: 'application.accept',
-  APPLICATION_ROUTE: 'application.route',
-  APPLICATION_DECIDE: 'application.decide',
+  APPLICATION_SUBMIT: `${Modules.APPLICATION}.submit`,
+  APPLICATION_VIEW_OWN: `${Modules.APPLICATION}.view_own`,
+  APPLICATION_VIEW: `${Modules.APPLICATION}.view`,
+  APPLICATION_ACCEPT: `${Modules.APPLICATION}.accept`,
+  APPLICATION_ROUTE: `${Modules.APPLICATION}.route`,
+  APPLICATION_DECIDE: `${Modules.APPLICATION}.decide`,
 
-  ACT_PREPARE: 'act.prepare',
-  ACT_REVIEW: 'act.review',
-  ACT_ASSIGN: 'act.assign',
-  ACT_REVIEW_CRITICAL: 'act.review_critical',
+  ACT_PREPARE: `${Modules.ACT}.prepare`,
+  ACT_REVIEW: `${Modules.ACT}.review`,
+  ACT_ASSIGN: `${Modules.ACT}.assign`,
+  ACT_REVIEW_CRITICAL: `${Modules.ACT}.review_critical`,
 
-  TERMS_MANAGE: 'terms.manage',
+  TERMS_MANAGE: `${Modules.TERMS}.manage`,
 
-  PAYMENT_MANAGE: 'payment.manage',
+  PAYMENT_MANAGE: `${Modules.PAYMENT}.manage`,
 
-  LETTER_MANAGE: 'letter.manage',
+  LETTER_MANAGE: `${Modules.LETTER}.manage`,
 
-  CALENDAR_MANAGE: 'calendar.manage',
+  CALENDAR_MANAGE: `${Modules.CALENDAR}.manage`,
 
-  REGISTRY_VIEW: 'registry.view',
-  REGISTRY_MANAGE: 'registry.manage',
+  REGISTRY_VIEW: `${Modules.REGISTRY}.view`,
+  REGISTRY_MANAGE: `${Modules.REGISTRY}.manage`,
 } as const;

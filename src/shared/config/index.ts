@@ -9,5 +9,6 @@ export { queries } from './constants/queries';
 export { FilterDropdownKeys } from './constants/filter-dropdown-keys';
 export { SortOrders } from './constants/sort-orders';
 export { Statuses } from './constants/statuses';
+export { Periods } from './constants/periods';
 
 export { statusTagConfig } from './settings/status-tag';

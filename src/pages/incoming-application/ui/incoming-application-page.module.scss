@@ -1,0 +1,12 @@
+.incoming-application-page {
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--ant-margin);
+    margin-bottom: var(--ant-margin);
+  }
+  &__tabs-header {
+    max-width: 1000px;
+  }
+}

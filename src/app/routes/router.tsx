@@ -4,12 +4,10 @@ import {
   AuthPage,
   LoginPage,
   RegisterPage,
-  DashboardPage,
-  ApplicationsPage,
-  ApplicationPage,
-  CreateApplicationPage,
+  AdminDashboardPage,
+  IncomingApplicationsPage,
+  IncomingApplicationPage,
   NotificationsPage,
-  PaymentHistoryPage,
   TechnicalSpecificationsPage,
   CommunicationsRegisterPage,
   CreateCommunicationRegisterPage,
@@ -77,27 +75,19 @@ const router = createBrowserRouter([
         children: [
           {
             path: routes.DASHBOARD,
-            element: <DashboardPage />,
+            element: <AdminDashboardPage />,
           },
           {
             path: routes.APPLICATIONS,
-            element: <ApplicationsPage />,
+            element: <IncomingApplicationsPage />,
           },
           {
             path: routes.SINGLE_APPLICATION(':id'),
-            element: <ApplicationPage />,
-          },
-          {
-            path: routes.CREATE_APPLICATION(),
-            element: <CreateApplicationPage />,
+            element: <IncomingApplicationPage />,
           },
           {
             path: routes.NOTIFICATIONS,
             element: <NotificationsPage />,
-          },
-          {
-            path: routes.PAYMENT_HISTORY,
-            element: <PaymentHistoryPage />,
           },
           {
             path: routes.TECHNICAL_SPECIFICATIONS,
